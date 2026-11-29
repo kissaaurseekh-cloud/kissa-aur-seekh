@@ -92,7 +92,7 @@ d.polygon([(540, 1420), (440, 1290), (495, 1290), (495, 1170), (585, 1170), (585
 f = F(50); t = 'Kissa Aur Seekh'; w = f.getlength(t) + 70
 d.rounded_rectangle([(1080 - w) / 2, 1600, (1080 + w) / 2, 1690], radius=45, fill=(229, 57, 53)); d.text(((1080 - f.getlength(t)) / 2, 1610), t, font=f, fill=(255, 255, 255))
 ec.save('out/endcard.png')
-from ai4b_tts import say
+from voice import say
 import soundfile as sf, numpy as np
 wv, sr = say(tz['end_line'], 'female'); aa = np.abs(wv); ii = np.where(aa > 0.015)[0]; wv = wv[max(0, ii[0] - 400):ii[-1] + 1200]
 sf.write('out/end_raw.wav', wv, sr)

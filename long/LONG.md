@@ -41,6 +41,7 @@ Raw file URL base: `https://raw.githubusercontent.com/kissaaurseekh-cloud/kissa-
    Garuda, both freed). Check details against at least two reliable sources (the Purana itself, Ramayana /
    Mahabharata, Puranic Encyclopaedia, Wikipedia); word popular beliefs as "माना जाता है…".
    For non-mythology picks: a deeper version of the same story with the same lesson, no sequel cliffhangers.
+   - Voice: `make_vo.py` imports `say` from `engine/voice.py` (Piper pratham/rohan, see CLAUDE.md "VOICE"); no atempo.
    - Length 5–8 minutes, 14–20 scenes, 2–4 lines each. Speakers `F` (narrator, women, children, animals,
      deities' words in narration) and `M` (men). Kid-safe.
    - **First 15 seconds (cold open)**: start on the most dramatic moment (picture + one line), ask the big
@@ -48,7 +49,7 @@ Raw file URL base: `https://raw.githubusercontent.com/kissaaurseekh-cloud/kissa-
      जानते हैं।" Voice from the first second. No slow title card, no recap of the Short, no "नमस्कार".
    - Keep a lesser-known detail for the last third (and actually deliver it) so people stay.
    - End: `lesson` (first line "सीख।" + 1–2 lines for "हम/आप" today) and a SHORT outro (≤ 6 s, one line:
-     "ऐसी और कथाओं के लिए, चैनल को सब्सक्राइब करें।"). No long Like/Share/Subscribe sequence.
+     "ऐसी और कथाओं के लिए, चैनल को सबस्क्राइब कीजिए।"). No long Like/Share/Subscribe sequence.
 5. `lrender.py`: landscape 1920×1080, ground y=900, captions at the bottom. Rewrite the `s_<scene>` functions
    and `FN` with engine characters (sart.py: `shiv`, `parvati`, `kailash`, `cosmos`, `deva`, `asura`, `light_rays`;
    gnart.py: `ganesh`, `kartikeya`, `peacock`, `mushak`; vart.py: `vishnu`, `garuda`, `vishnu_garuda`, `chakra`,

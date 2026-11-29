@@ -7,7 +7,7 @@ Weekly long videos (Saturday pick, Sunday long video) follow `long/LONG.md`.
 
 ## Daily run (do these in order)
 
-1. `./setup.sh` (installs packages, downloads the AI4Bharat Hindi voice model ~1.5 GB).
+1. `./setup.sh` (installs packages, downloads the Piper Hindi voices pratham + rohan, ~130 MB).
 2. Read `log/state.json`.
    - If `queue` is not empty, take the first item. If it has `"youtube_id"`, the video was already uploaded
      as private: skip building and uploading, run steps 6c–6f with that id, then step 7. Otherwise build it with its `cover` lines.
@@ -78,7 +78,7 @@ contradiction, told fast (~45 s), beat well-known stories told slowly.
   lesser-known twist of a known one. If you can't write such a hook in ≤ 8 words, pick another story.
 - START FROM `templates/short_v2/` (copy the folder to `stories/NN_slug/`): its `render.py` already has the v2
   timing (voice on frame 1, tiny gaps), the hook punch-in, a slow camera push on every scene, hard cuts,
-  the one-line सीख scene and the 2–3 s looping outro; its `make_vo.py` speaks at atempo 1.17. Copy scene
+  the one-line सीख scene and the 2–3 s looping outro; its `make_vo.py` uses `engine/voice.py` at pace 1.12. Copy scene
   drawing code / characters from the older story folders as needed.
 - `script.py` (same format): 7–9 scenes, ONE line per scene (two only for the सीख), each line ≤ ~3.5 s,
   total video **25–40 s** (speech ~22–35 s). Speakers: `F` = narrator (also non-human characters), `M` = men.
@@ -87,7 +87,12 @@ contradiction, told fast (~45 s), beat well-known stories told slowly.
   - Scene 2 goes straight into the PROBLEM (no "एक दिन…" setup). Fold who/where into that line.
   - Every scene adds something new; re-raise the tension before the twist. Reveal the answer at ~70–80 %.
   - `lesson`: lines exactly `("F","सीख।")` + ONE short sentence for "हम/आप" today.
-  - `outro`: exactly `("F","ऐसी कहानियों के लिए, सब्सक्राइब करें!", "ऐसी कहानियों के लिए, Subscribe करें!")`.
+  - `outro`: exactly `("F","ऐसी और कहानियों के लिए, चैनल को सबस्क्राइब कीजिए।", "ऐसी और कहानियों के लिए, चैनल को Subscribe कीजिए।")`.
+- VOICE (Akshita chose it by ear, 29 Nov 2026; the old AI4Bharat FastPitch voice + atempo sounded fake):
+  `engine/voice.py` = Piper `pratham` for `F` (narrator), Piper `rohan` for `M`. Always import `say` from
+  `voice`, never `ai4b_tts`. Change speed only with `say(..., pace=…)` (inside the model), NEVER with ffmpeg
+  `atempo`. Write "सबस्क्राइब" (not "सब्सक्राइब", which it says as "sub-sa-kraib"); if another word comes out
+  wrong, add a spelling fix to `FIX` in `engine/voice.py`.
 - `render.py`:
   - FRAME 1 RULE: `hook_scene()` draws the mystery thing big (filling most of the screen), bright, in
     motion; `hook_title()` draws the 2-line question (≤ 14 characters per line) at full opacity from frame 1,
