@@ -65,7 +65,7 @@ def fit(t, s, w=1000):
     return f
 d.text((70, 150), th['l1'], font=fit(th['l1'], 170), fill=(255, 244, 220), stroke_width=12, stroke_fill=(120, 30, 20))
 d.text((80, 420), th['l2'], font=fit(th['l2'], 120), fill=(255, 214, 64), stroke_width=10, stroke_fill=(60, 20, 0))
-d.rounded_rectangle([80, 640, 600, 740], radius=45, fill=(229, 57, 53)); d.text((120, 650), 'पूरी कहानी', font=F(60), fill=(255, 255, 255))
+d.rounded_rectangle([80, 640, 600, 740], radius=45, fill=(229, 57, 53)); d.text((120, 650), th.get('pill', 'पूरी कहानी'), font=F(60), fill=(255, 255, 255))
 im.convert('RGB').resize((1280, 720)).save('thumbnail.jpg', quality=92)
 im.convert('RGB').resize((320, 180)).save('thumbnail_small.jpg', quality=90)   # how it looks in the feed: must still read
 if 'teaser' not in meta:   # since Nov 2026 no teaser Short is made
