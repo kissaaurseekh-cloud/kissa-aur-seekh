@@ -10,7 +10,7 @@
    "sunday": "2026-11-29",
    "pick": "07_ganesh_parikrama",
    "pick_id": "TWr7XQ1yV4s",
-   "status": "picked",
+   "status": "long_published",
    "ranking": [
     [
      "07_ganesh_parikrama",
@@ -56,7 +56,9 @@
     ]
    ],
    "long_folder": "long/02_ganesh_parikrama_katha",
-   "long_id": "URlsEw1Rrew"
+   "long_id": "URlsEw1Rrew",
+   "long_date": "2026-11-29"
   }
- ]
+ ],
+ "long_playlist_id": "PLT34M08bPzeE"
 }
