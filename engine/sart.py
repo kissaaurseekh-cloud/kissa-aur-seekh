@@ -115,7 +115,7 @@ def light_rays(c, x, y, t, a=1.0, col='#FFF3B0', n=14, L=1400):
 SKIN = '#E9D8C4'     # ash-smeared skin
 BLUE = '#1E5BD8'
 
-def shiv(c, x, gy, s=1.0, t=0.0, eyes='calm', smile=True, hands='rest', cup=0.0, throat=0.0, throat_green=0.0, aura=0.0, talk=False, sil=0.0):
+def shiv(c, x, gy, s=1.0, t=0.0, eyes='calm', smile=True, hands='rest', cup=0.0, throat=0.0, throat_green=0.0, aura=0.0, talk=False, sil=0.0, moon_a=1.0):
     """Shiv ji standing; about 900 units tall at s=1. Feet at gy.
     hands: 'rest' (blessing + trishul) | 'cup' (bowl at chest, cup = poison amount) | 'drink' (bowl at mouth).
     throat: 0..1 blue, throat_green: green glow (poison inside). sil: 0..1 dark silhouette."""
@@ -220,7 +220,7 @@ def shiv(c, x, gy, s=1.0, t=0.0, eyes='calm', smile=True, hands='rest', cup=0.0,
     moon = skia.Path(); moon.addCircle(-48, cy - 205, 32)
     cut = skia.Path(); cut.addCircle(-36, cy - 215, 28)
     moon = skia.Op(moon, cut, skia.PathOp.kDifference_PathOp)
-    c.drawPath(moon, P(C('#FFF8E1')))
+    if moon_a > 0: c.drawPath(moon, P(C("#FFF8E1", int(255 * min(1, moon_a)))))
     # ganga spray
     for i in range(4): c.drawCircle(30 + i * 10, cy - 250 - i * 16, 8 - i, P(C('#B3E5FC')))
     if hands == 'drink':
