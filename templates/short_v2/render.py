@@ -276,6 +276,13 @@ def s_outro(c, t, Tt, L):
 
 FN = dict(hook=s_hook, grab=s_grab, fight=s_fight, tired=s_tired, lotus=s_lotus, vishnu=s_vishnu, reveal=s_reveal, lesson=s_lesson, outro=s_outro)
 
+def grade(c):
+    """devotional look (30 Nov 2026): slight warm tint + dark-amber vignette, so scenes read as katha, not a kids' cartoon."""
+    c.drawRect(skia.Rect(0, 0, W, H), P(C('#FF8A00', 16)))
+    vg = skia.Paint(AntiAlias=True, Shader=skia.GradientShader.MakeRadial(skia.Point(W / 2, 820), 1250,
+                    [C('#120600', 0), C('#120600', 0), C('#120600', 160)], [0.0, 0.55, 1.0]))
+    c.drawRect(skia.Rect(0, 0, W, H), vg)
+
 def frame(sid, t, Tt, L):
     surf = skia.Surface(W, H); c = surf.getCanvas()
     # v2: something always moves - punch-in on the hook, slow push-in on every other scene, hard cuts (no black fades)
@@ -284,6 +291,7 @@ def frame(sid, t, Tt, L):
     c.save(); c.translate(W / 2, 800); c.scale(z, z); c.translate(-W / 2, -800)
     FN[sid](c, t, Tt, L)
     c.restore()
+    grade(c)
     if sid not in ('hook', 'lesson', 'outro'): subtitle(c, L, t)
     return surf.makeImageSnapshot().toarray(colorType=skia.kRGBA_8888_ColorType)
 

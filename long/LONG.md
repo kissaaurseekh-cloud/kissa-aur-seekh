@@ -1,5 +1,9 @@
 # Weekly long video – instructions (v2, since 27 Nov 2026)
 
+**PAUSED since 30 Nov 2026 (Akshita's decision: the long videos got 29 and 3 views; all effort goes into the
+daily Shorts). Every section below says: STOP now, without messaging, and change nothing. Remove this paragraph
+only when Akshita asks to restart the long videos.**
+
 Every week the most-loved Short (Monday–Saturday) becomes a 16:9 long video on Sunday ~7 PM IST:
 **the full traditional katha** behind that Short. Owner: Akshita. Fully automatic.
 State lives in `log/weekly.json` (`weeks` list, newest last). "This week" = the coming/current Sunday's date.

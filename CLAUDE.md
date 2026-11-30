@@ -3,7 +3,7 @@
 This repo makes and publishes one vertical (1080×1920) Hindi moral-story YouTube Short a day
 for the channel **Kissa Aur Seekh** (@KissaAurSeekh). Owner: Akshita. Publishing is fully automatic,
 so quality checks below are mandatory.
-Weekly long videos (Saturday pick, Sunday long video) follow `long/LONG.md`.
+Weekly long videos are PAUSED (Akshita, 30 Nov 2026: 29 and 3 views; all effort goes into the Shorts). See `long/LONG.md`.
 
 ## Daily run (do these in order)
 
@@ -72,6 +72,19 @@ contradiction, told fast (~45 s), beat well-known stories told slowly.
 - Theme: stories from Hindu gods / mythology (see the scheduled task prompt for the weekday deity rule),
   traditional version only, deities respectful and recognisable, kid-safe. Avoid anything already in
   `published`/`queue` or `stories/`. No "why do we do this ritual" explainers (separate channel).
+- DIAGNOSIS (channel analytics to 26 Nov 2026, Akshita agreed 30 Nov): even the hits hold viewers worse than
+  most Shorts of the same length (YouTube's relative retention 0.11–0.40, 0.5 = typical); half the viewers are gone
+  by ~11–13 s. YouTube also seeds us to KIDS: search terms that found us were "chu chu tv", "motu aur sheru",
+  "makeup cartoon", "cartoon cartoon cartoon" (≈0 % watched), while 88 % of real viewers are adults 25–44.
+  The god stories got 47–980 views, the everyday moral stories 11–50. Hence the rules below.
+- DEITY: always a WELL-KNOWN deity people already search for (Ganesh Ji, Shiv Ji/Mahadev, Hanuman Ji, Krishna,
+  Ram Ji, Vishnu Ji, Durga/Lakshmi Maa, Shani Dev, Surya Dev) with a surprising "why/how?" question about them.
+  The episode itself may be famous (Ganesh parikrama, Neelkanth, 931 and 255 views) or a lesser-known twist.
+- LOOK = devotional, NOT a kids' cartoon: rich, deep colours (saffron, maroon, gold, indigo/night-blue skies,
+  temple-lamp warm light) instead of flat pastel sky-blue; dramatic light (glow behind the deity, light rays,
+  rim light, the template's vignette/warm grade in `frame()`); at least one big CLOSE-UP of the deity's face
+  (head + shoulders filling the upper half) in the hook or the reveal; calm, dignified faces (no googly eyes,
+  no comic shock faces, no slapstick); no toy-like props. Animals and side characters stay simple.
 - Pick the ANGLE before the story: the best hooks are a CONTRADICTION or an impossible-looking picture —
   something great + something that seems wrong ("इतना बड़ा हाथी… पतली रस्सी से क्यों बंधा?",
   "शिव जी ने ज़हर क्यों पिया?", "ये हाथी सिर्फ़ एक कमल से कैसे बचा?"). Prefer a lesser-known episode or a
@@ -124,8 +137,9 @@ video English subtitles + an English title/description (steps 6g–6h) and a que
 - Title (≤ 70 chars; the first ~40 chars must work alone because the Shorts feed cuts the rest):
   `<deity name first + the hook question in Hinglish> <1 emoji> <Devanagari story/deity keyword> #shorts`.
   The title must ask the SAME question as the video's hook. Name the deity the way people search
-  (Shiv Ji / Mahadev, Hanuman Ji, Krishna, Ganesh Ji, Vishnu Ji…) and add "<story or deity> की कहानी".
-  e.g. `Shiv Ji Ne Zehar Kyun Piya? 😳 नीलकंठ की कहानी #shorts`,
+  (Shiv Ji / Mahadev, Hanuman Ji, Krishna, Ganesh Ji, Vishnu Ji…) and add "<story or deity> कथा" / "की कथा"
+  ("katha", never "cartoon", "kids", "bacchon ki" or "moral story" in titles, tags or descriptions).
+  e.g. `Shiv Ji Ne Zehar Kyun Piya? 😳 नीलकंठ की कथा #shorts`,
   `Vishnu Ji Ne Ek Kamal Ke Liye Haathi Kyun Bachaya? 🪷 गजेंद्र मोक्ष #shorts`.
   No ALL CAPS, no clickbait the video doesn't deliver.
 - Description:
@@ -135,15 +149,15 @@ video English subtitles + an English title/description (steps 6g–6h) and a que
      phrases (story name, deity name, e.g. "samudra manthan", "Mahadev ki kahani").
   4. `Seekh: …`; for god stories also `Katha: <source>` (e.g. Shiv Puran / Bhagwat Puran / Ramayan).
   5. A question line that invites comments, e.g. "Aapko is kahani se kya seekh mili? Comment mein batayein 🙏".
-  6. `Kissa Aur Seekh par roz milegi ek nayi 1-minute Hindi moral story. Kahani achhi lagi to Like, Share aur
+  6. `Kissa Aur Seekh par roz milegi ek nayi bhakti katha. Kahani achhi lagi to Like, Share aur
      Subscribe zaroor karein!`
   7. Last line, 5–7 hashtags, most specific first (the first three show above the title):
      god stories e.g. `#mahadev #shivji #shorts #hindistory #bhakti #kissaaurseekh`;
-     other stories e.g. `#shorts #hindistory #moralstory #hindikahani #motivation #kissaaurseekh`.
+     (never #moralstory, #cartoon, #kids).
 - Tags (≤ 500 chars total): story-specific first — 8–10 variants of the story/deity name in English,
   Hinglish and Devanagari (e.g. "neelkanth story", "shiv ji ki kahani", "शिव जी की कहानी", "samudra manthan",
-  "mahadev story", "har har mahadev", "bhakti story") — then the general ones: hindi moral story,
-  moral stories in hindi, hindi kahani, prerak kahani, 1 minute story, kissa aur seekh.
+  "mahadev story", "har har mahadev", "bhakti story") — then the general ones: hindu mythology, pauranik katha,
+  bhakti katha, sanatan dharma, hindi katha, kissa aur seekh. Never "cartoon", "kids", "moral story" tags.
 - English localization (step 6h): `en_title` = natural English version of the title keeping the keyword
   (e.g. "Why Did Lord Shiva Drink the Poison? 😳 Neelkanth Story #shorts"); `en_description` = 3–4 English
   lines (hook, story without ending, lesson) + the same hashtags.
