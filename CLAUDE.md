@@ -11,14 +11,15 @@ Weekly long videos are PAUSED (Akshita, 30 Nov 2026: 29 and 3 views; all effort 
 2. Read `log/state.json`.
    - If `queue` is not empty, take the first item. If it has `"youtube_id"`, the video was already uploaded
      as private: skip building and uploading, run steps 6c–6f with that id, then step 7. Otherwise build it with its `cover` lines.
-   - If `queue` is empty, write a NEW story (next section) as `stories/NN_slug/`
-     (NN = `next_number`).
+   - If `queue` is empty, make the next `todo` topic from `log/topics.md` (its rules are at the top of that file;
+     mark it done there in the step-7 commit). Only when no topic fits, write a NEW story (next section).
+     Either way the story goes in `stories/NN_slug/` (NN = `next_number`).
 3. Build: `python3 engine/build.py stories/NN_slug "<cover line 1>" "<cover line 2>" <hook_time>`
    → writes `videos/NN_slug.mp4` and `videos/NN_slug_cover.jpg` (~3 min).
 4. Check: Read `stories/NN_slug/sheet.jpg` (still frames) and the cover jpg. Also pull frame 0, frame 8 and the last
    frame from the mp4 (`ffmpeg -vf "select='eq(n\,0)+eq(n\,8)+eq(n\,LAST)'",tile`) and view them: frame 0 must already
    show the big question text + the mystery thing (no black, no blink, nothing cut off), and the last frame must look
-   like frame 0 (seamless loop). Check the length (`ffprobe`): 25–40 s. Fix anything broken
+   like frame 0 (seamless loop). Check the length (`ffprobe`): 18–25 s. Fix anything broken
    (overlapping text, characters off-screen, black areas, unreadable captions, a scene that doesn't match
    its line) and rebuild. Do not publish a video with visible problems.
 5. Commit and push: `git add -A && git commit -m "Story NN: <title>" && git -c push.negotiate=true push`.
@@ -55,12 +56,21 @@ Weekly long videos are PAUSED (Akshita, 30 Nov 2026: 29 and 3 views; all effort 
       `querystring` = `{"part":"snippet"}`, body
       `{"snippet":{"videoId":"<id>","topLevelComment":{"snippet":{"textOriginal":"<comment>"}}}}`.
       Never blocks publishing.
-7. Update `log/state.json`: move the item to `published` (slug, title, youtube_id, date), increase
+7. Update `log/state.json`: move the item to `published` (slug, title, youtube_id, date), mark the topic `done (NN_slug)` in `log/topics.md`, increase
    `next_number` if a new story was made, and delete `videos/*.mp4` older than the 3 newest to keep the repo
    small (`git rm`). Commit and push.
 8. Final message: the title and YouTube link.
 
-## Writing a new story (Short v2 format, since 27 Nov 2026)
+## Writing a new story (Short v3 format, since 2 Dec 2026; v2 rules below still apply unless changed here)
+
+v3 (Akshita approved, 2 Dec 2026): analytics 15 Nov–2 Dec showed viewers stay ~13–26 s whatever the length, so the
+30–40 s v2 Shorts were only 33–48 % watched; 1 share and 4 subscribers in ~2,700 views. Hence: 18–24 s, 6 scenes
+(hook, problem, rising tension, reveal, payoff, सीख) + a SILENT ~1.2 s outro; no spoken Subscribe line; no spoken
+"सीख।"; reveal at 65–75 %. Topics come from `log/topics.md`. Hook test: if most Hindu viewers already know the
+answer (e.g. Sanjeevani, Gajendra moksh), pick another angle. End on a warm, quotable line worth forwarding
+to family. Plan and reasoning: Claude Docs "Kissa Aur Seekh – Growth Plan (Dec 2026)".
+
+### v2 background (27 Nov 2026)
 
 Why this format (channel data, Nov 2026): 94 % of views come from the Shorts feed, and 54 % of viewers swiped
 away in the first 1–2 s. People who stayed left at ~10 s (slow setup) and again when the सीख card and the 11 s
@@ -91,16 +101,16 @@ contradiction, told fast (~45 s), beat well-known stories told slowly.
   lesser-known twist of a known one. If you can't write such a hook in ≤ 8 words, pick another story.
 - START FROM `templates/short_v2/` (copy the folder to `stories/NN_slug/`): its `render.py` already has the v2
   timing (voice on frame 1, tiny gaps), the hook punch-in, a slow camera push on every scene, hard cuts,
-  the one-line सीख scene and the 2–3 s looping outro; its `make_vo.py` uses `engine/voice.py` at pace 1.12. Copy scene
+  the one-line सीख scene and the silent ~1.2 s looping outro (v3); its `make_vo.py` uses `engine/voice.py` at pace 1.12. Copy scene
   drawing code / characters from the older story folders as needed.
-- `script.py` (same format): 7–9 scenes, ONE line per scene (two only for the सीख), each line ≤ ~3.5 s,
-  total video **25–40 s** (speech ~22–35 s). Speakers: `F` = narrator (also non-human characters), `M` = men.
+- `script.py` (same format): 7 entries = 6 spoken scenes + the silent outro, ONE line per scene, each line ≤ ~3.5 s,
+  total video **18–24 s** (speech ~15–20 s). Speakers: `F` = narrator (also non-human characters), `M` = men.
   - `hook` (≈2–2.5 s): the question itself, spoken from frame 1, ≤ 8 words, no "एक गाँव में…", no names the
     viewer doesn't know yet.
   - Scene 2 goes straight into the PROBLEM (no "एक दिन…" setup). Fold who/where into that line.
-  - Every scene adds something new; re-raise the tension before the twist. Reveal the answer at ~70–80 %.
-  - `lesson`: lines exactly `("F","सीख।")` + ONE short sentence for "हम/आप" today.
-  - `outro`: exactly `("F","ऐसी और कहानियों के लिए, चैनल को सबस्क्राइब कीजिए।", "ऐसी और कहानियों के लिए, चैनल को Subscribe कीजिए।")`.
+  - Every scene adds something new; re-raise the tension before the twist. Reveal the answer at ~65–75 %, then end within ~5 s.
+  - `lesson`: ONE spoken line only, a short sentence for "हम/आप" today (the card shows "सीख" as its heading).
+  - `outro`: exactly `("outro", [])` = silent ~1.2 s Subscribe button over the hook picture (v3; no spoken line).
 - VOICE (Akshita chose it by ear, 29 Nov 2026; the old AI4Bharat FastPitch voice + atempo sounded fake):
   `engine/voice.py` = Piper `pratham` for `F` (narrator), Piper `rohan` for `M`. Always import `say` from
   `voice`, never `ai4b_tts`. Change speed only with `say(..., pace=…)` (inside the model), NEVER with ffmpeg

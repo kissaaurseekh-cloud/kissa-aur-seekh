@@ -19,6 +19,8 @@ def build_timeline():
         lead = {'hook': 0.0}.get(sid, 0.05)
         gap = {'lesson': 0.15}.get(sid, 0.06)
         tail = {'outro': 0.5, 'lesson': 0.35, 'reveal': 0.6, 'lotus': 0.3, 'vishnu': 0.25, 'hook': 0.1}.get(sid, 0.12)
+        if not lines:   # v3 (2 Dec 2026): silent outro = ~1.2 s Subscribe button over the hook picture, then loop
+            tl.append((sid, 1.2, [])); continue
         t = lead; L = []
         for i, item in enumerate(lines):
             txt = item[2] if len(item) > 2 else item[1]
@@ -232,9 +234,9 @@ def s_lesson(c, t, Tt, L):
     c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(60, 70, 1020, 560), 40, 40), P(C('#FFF8EC', 235)))
     c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(60, 70, 1020, 560), 40, 40), P(C('#1E5BD8'), 6))
     draw_img(c, T('seekh', 'सीख', 100, fill=(30, 80, 190, 255), stroke=(0, 0, 0, 0), sw=0), W / 2, 160, 1)
-    if len(L) > 1:
-        a = ease((t - L[1][0] + .15) / .25)
-        draw_img(c, T(('ls', 1), L[1][2], 62, maxw=860, fill=(40, 30, 60, 255), stroke=(0, 0, 0, 0), sw=0), W / 2, 380, a)
+    if L:   # v3: one spoken line (no separate "सीख।")
+        a = ease((t - L[-1][0] + .15) / .25)
+        draw_img(c, T(('ls', 1), L[-1][2], 62, maxw=860, fill=(40, 30, 60, 255), stroke=(0, 0, 0, 0), sw=0), W / 2, 380, a)
 
 def icon(c, kind, x, y, col='#FFFFFF'):
     p = P(C(col))
@@ -253,12 +255,12 @@ def icon(c, kind, x, y, col='#FFFFFF'):
         c.drawPath(bl, p); c.drawCircle(x, y + 26, 8, p); c.drawCircle(x, y - 36, 5, p)
 
 def s_outro(c, t, Tt, L):
-    """2-3 s outro drawn over the HOOK picture, so the video loops straight back into the question."""
+    """silent ~1.2 s outro (v3) drawn over the HOOK picture, so the video loops straight back into the question."""
     hook_scene(c, t)
     k = ease(t / .25) * clamp((Tt - 0.15 - t) / 0.3)   # button pops in, then fades out before the loop
     c.saveLayerAlpha(None, int(255 * k))
     c.save(); c.translate(W / 2, 560); c.scale(0.85 + 0.15 * k, 0.85 + 0.15 * k)
-    press = L[0][0] + (L[0][1] - L[0][0]) * 0.7; done = t > press
+    press = L[0][0] + (L[0][1] - L[0][0]) * 0.7 if L else Tt * 0.45; done = t > press
     c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-330, -80, 330, 80), 80, 80), P(C('#7A7A7A' if done else '#E53935')))
     c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-330, -80, 330, 80), 80, 80), P(C('#FFFFFF'), 6))
     icon(c, 'sub', -230, 0)
@@ -309,7 +311,7 @@ if __name__ == '__main__':
     if sys.argv[1] == 'stills':
         os.makedirs('stills', exist_ok=True); ims = []
         for sid, Tt, L in tl:
-            for tt in (L[0][0] + 0.8, L[-1][1] - 0.2):
+            for tt in ((L[0][0] + 0.8, L[-1][1] - 0.2) if L else (0.4, Tt - 0.05)):
                 ims.append(Image.fromarray(frame(sid, tt, Tt, L)).convert('RGB').resize((270, 480)))
         sheet = Image.new('RGB', (270 * 5, 480 * 4))
         for i, im in enumerate(ims): sheet.paste(im, ((i % 5) * 270, (i // 5) * 480))
