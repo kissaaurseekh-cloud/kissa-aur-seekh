@@ -7,7 +7,7 @@ Full reasoning: Growth Plan doc (Claude Docs, "Kissa Aur Seekh – Growth Plan (
 
 | # | Post by | Topic | Hook (on screen, ≤ 14 chars a line when split) | Source | Status |
 |---|---|---|---|---|---|
-| 1 | 3 Dec | Barbarik / Khatu Shyam (Ekadashi 4 Dec) | कृष्ण ने इस वीर का सिर क्यों माँगा? | Skanda Puran, Kaumarika Khand | todo |
+| 1 | 3 Dec | Barbarik / Khatu Shyam (Ekadashi 4 Dec) | कृष्ण ने इस वीर का सिर क्यों माँगा? | Skanda Puran, Kaumarika Khand | done (14_barbarik) |
 | 7 | 4 Dec | Kumbhakarna's six-month sleep (Nidrasan instead of Indrasan) | कुम्भकर्ण छह महीने क्यों सोता था? | Valmiki Ramayan, Uttar Kand | todo |
 | 10 | 5 Dec | Shani Dev's sideways look (his wife's curse) | शनि देव की नज़र टेढ़ी क्यों? | Brahma Puran | todo |
 | 3 | 6 Dec | Ashwatthama still alive (Krishna's curse; keep it non-graphic) | ये योद्धा आज भी ज़िंदा क्यों है? | Mahabharat, Sauptik Parva | todo |
