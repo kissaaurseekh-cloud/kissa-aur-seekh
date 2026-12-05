@@ -10,7 +10,7 @@ Full reasoning: Growth Plan doc (Claude Docs, "Kissa Aur Seekh – Growth Plan (
 | 1 | 3 Dec | Barbarik / Khatu Shyam (Ekadashi 4 Dec) | कृष्ण ने इस वीर का सिर क्यों माँगा? | Skanda Puran, Kaumarika Khand | done (14_barbarik) |
 | 7 | 4 Dec | Kumbhakarna's six-month sleep (Nidrasan instead of Indrasan) | कुम्भकर्ण छह महीने क्यों सोता था? | Valmiki Ramayan, Uttar Kand | done (15_kumbhakarna) |
 | 10 | 5 Dec | Shani Dev's sideways look (his wife's curse) | शनि देव की नज़र टेढ़ी क्यों? | Brahma Puran | done (16_shani_drishti) |
-| 3 | 6 Dec | Ashwatthama still alive (Krishna's curse; keep it non-graphic) | ये योद्धा आज भी ज़िंदा क्यों है? | Mahabharat, Sauptik Parva | todo |
+| 3 | 6 Dec | Ashwatthama still alive (Krishna's curse; keep it non-graphic) | ये योद्धा आज भी ज़िंदा क्यों है? | Mahabharat, Sauptik Parva | done (17_ashwatthama) |
 | 2 | 7 Dec | Ravan lifts Kailash, Shiv presses his toe, Shiv Tandav (Masik Shivratri) | रावण ने कैलाश उठाया, फिर क्यों रोया? | Valmiki Ramayan, Uttar Kand | todo |
 | 5 | 8 Dec | Panchmukhi Hanuman (Ahiravan) | हनुमान जी ने पाँच मुख क्यों लिए? | Ahiravan katha (folk Ramayan tradition) | todo |
 | 15 | 9 Dec | Ganesh breaks his tusk to keep writing the Mahabharat | गणेश जी ने अपना दाँत क्यों तोड़ा? | Mahabharat tradition | todo |
