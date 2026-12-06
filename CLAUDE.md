@@ -3,7 +3,7 @@
 This repo makes and publishes one vertical (1080×1920) Hindi moral-story YouTube Short a day
 for the channel **Kissa Aur Seekh** (@KissaAurSeekh). Owner: Akshita. Publishing is fully automatic,
 so quality checks below are mandatory.
-Weekly long videos are PAUSED (Akshita, 30 Nov 2026: 29 and 3 views; all effort goes into the Shorts). See `long/LONG.md`.
+Weekly long videos are PAUSED (Akshita, 30 Nov 2026, again 6 Dec 2026: 32 and 4 views; all effort goes into the Shorts). See `long/LONG.md`.
 
 ## Daily run (do these in order)
 
@@ -69,6 +69,18 @@ v3 (Akshita approved, 2 Dec 2026): analytics 15 Nov–2 Dec showed viewers stay 
 "सीख।"; reveal at 65–75 %. Topics come from `log/topics.md`. Hook test: if most Hindu viewers already know the
 answer (e.g. Sanjeevani, Gajendra moksh), pick another angle. End on a warm, quotable line worth forwarding
 to family. Plan and reasoning: Claude Docs "Kissa Aur Seekh – Growth Plan (Dec 2026)".
+
+### 6 Dec 2026 update (Akshita: "we need more and more views")
+In its first ~20 h, Ashwatthama (23 s) got 643 views, 12 likes and 4 comments; Barbarik, Kumbhakarna and Shani Dev (22 s, same
+template, same title style) got 5, 6 and 2. All four were public, not made for kids and processed, so the TOPIC/ANGLE
+decides whether the Shorts feed pushes a video. Rules from now on:
+- Topic test (before writing): a famous name people search (Ashwatthama, Hanuman Ji, Krishna, Karna, Ravan, Shiv Ji…)
+  PLUS a mystery or conflict people argue about: "still alive today?", a curse, a god fighting / losing / dying,
+  a hero giving up everything. Gentle "why does X look/behave like this" explainers are out.
+- Hook line: a bold claim + question that makes people want to argue in the comments (e.g. "ये योद्धा आज भी ज़िंदा क्यों है?").
+- First comment (step 6i): a YES/NO or A/B debate question about the story itself, e.g.
+  "Kya Ashwatthama aaj bhi zinda hai? 🤔 Haan ya Na, comment mein likhiye 👇" (easy to answer = more comments).
+- When a Short clearly beats the others, make a follow-up on the same theme within 1–3 days (topics.md has one ready).
 
 ### v2 background (27 Nov 2026)
 
