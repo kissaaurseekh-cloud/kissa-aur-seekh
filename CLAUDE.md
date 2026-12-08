@@ -10,7 +10,7 @@ Weekly long videos are PAUSED (Akshita, 30 Nov 2026, again 6 Dec 2026: 32 and 4 
 1. `./setup.sh` (installs packages, downloads the Piper Hindi voices pratham + rohan, ~130 MB).
 2. Read `log/state.json`.
    - If `queue` is not empty, take the first item. If it has `"youtube_id"`, the video was already uploaded
-     as private: skip building and uploading, run steps 6c–6f with that id, then step 7. Otherwise build it with its `cover` lines.
+     as private: skip building and uploading, run steps 6c–6i with that id (skip any step the item marks done, e.g. "thumbnail_done", "playlist_done", "captions_done", "captions_en_done", "localizations_done"), then step 7. Otherwise build it with its `cover` lines.
    - If `queue` is empty, make the next `todo` topic from `log/topics.md` (its rules are at the top of that file;
      mark it done there in the step-7 commit). Only when no topic fits, write a NEW story (next section).
      Either way the story goes in `stories/NN_slug/` (NN = `next_number`).
@@ -81,6 +81,13 @@ decides whether the Shorts feed pushes a video. Rules from now on:
 - First comment (step 6i): a YES/NO or A/B debate question about the story itself, e.g.
   "Kya Ashwatthama aaj bhi zinda hai? 🤔 Haan ya Na, comment mein likhiye 👇" (easy to answer = more comments).
 - When a Short clearly beats the others, make a follow-up on the same theme within 1–3 days (topics.md has one ready).
+
+### 8 Dec 2026: length test (Akshita)
+YouTube's channel assistant suggested going back to 45–60 s Shorts. Channel data (10 Nov–7 Dec) shows viewers leave after
+~13–26 s whatever the length, but the long Shorts got more seconds watched per view (Ganesh 26 s vs Ashwatthama 14 s).
+Akshita chose to TEST it on one strong topic first: `20_krishna_jara` (42 s, 10 spoken scenes, same v3 rules otherwise).
+All other Shorts stay 18–25 s until the result is in. About a week after it goes live, compare its views, average view
+duration, likes/comments and subscribers with the 20–25 s Shorts (YouTube app `get_report`, `video_top`) and tell Akshita.
 
 ### v2 background (27 Nov 2026)
 
