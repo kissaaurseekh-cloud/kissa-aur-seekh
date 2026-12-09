@@ -19,7 +19,7 @@ Full reasoning: Growth Plan doc (Claude Docs, "Kissa Aur Seekh – Growth Plan (
 | 3 | 6 Dec | Ashwatthama still alive (Krishna's curse; keep it non-graphic) | ये योद्धा आज भी ज़िंदा क्यों है? | Mahabharat, Sauptik Parva | done (17_ashwatthama) |
 | 2 | 7 Dec | Ravan lifts Kailash, Shiv presses his toe, Shiv Tandav (Masik Shivratri) | रावण ने कैलाश उठाया, फिर क्यों रोया? | Valmiki Ramayan, Uttar Kand | done (18_ravan_kailash) |
 | 16 | 8 Dec | Hanuman ji is still alive (Ram ji's boon: live as long as Ram katha is told; Gandhamadan as "maana jaata hai"). Follow-up to the Ashwatthama hit | हनुमान जी आज भी कहाँ हैं? | Valmiki Ramayan, Uttar Kand; Mahabharat, Van Parva | done (19_hanuman_chiranjeevi) |
-| 6 | 9 Dec | Narad gets a monkey face (ego) | विष्णु जी ने नारद को बंदर क्यों बनाया? | Ramcharitmanas, Bal Kand | todo |
+| 6 | 9 Dec | Narad gets a monkey face (ego) | विष्णु जी ने नारद को बंदर क्यों बनाया? | Ramcharitmanas, Bal Kand | done (21_narad_bandar) |
 | 17 | 10 Dec | Krishna's own end: Gandhari's curse, the hunter Jara's arrow (non-graphic, Krishna calm and smiling, returns to Vaikunth) | भगवान कृष्ण को तीर किसने मारा? | Mahabharat, Stri Parva + Mausal Parva | done (20_krishna_jara, 42 s length test, public 8 Dec) |
 | 12 | 11 Dec | Jambavan fights Krishna 28 days (Syamantak mani) | राम भक्त ने कृष्ण से युद्ध क्यों किया? | Bhagwat Puran, 10th Skandh | todo |
 | 5 | 12 Dec | Panchmukhi Hanuman (Ahiravan) | हनुमान जी ने पाँच मुख क्यों लिए? | Ahiravan katha (folk Ramayan tradition) | todo |
