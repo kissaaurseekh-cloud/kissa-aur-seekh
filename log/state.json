@@ -1,5 +1,5 @@
 {
- "next_number": 22,
+ "next_number": 23,
  "published": [
   {
    "slug": "01_aakhri_ghar",
@@ -128,6 +128,13 @@
    "title": "Vishnu Ji Ne Narad Ko Bandar Kyun Banaya? 🐒 नारद मोह की कथा #shorts",
    "youtube_id": "rGJHSMjBOmE",
    "date": "2026-12-09"
+  },
+  {
+   "slug": "22_sita_shraap",
+   "title": "Sita Haran Ek Shraap Tha? 😳 Narad Muni Ka Shraap | राम कथा #shorts",
+   "youtube_id": "KUbN4GdShkU",
+   "date": "2026-12-10",
+   "note": "extra Short: follow-up to the Narad hit (899 views in 24 h); first v4-hook test"
   }
  ],
  "queue": [],
