@@ -89,6 +89,27 @@ Akshita chose to TEST it on one strong topic first: `20_krishna_jara` (42 s, 10 
 All other Shorts stay 18–25 s until the result is in. About a week after it goes live, compare its views, average view
 duration, likes/comments and subscribers with the 20–25 s Shorts (YouTube app `get_report`, `video_top`) and tell Akshita.
 
+### 10 Dec 2026: opening test, "v4 hook" (Akshita: "70 % swiped away, we need to focus on it")
+Narad (21) got good views but only 28.4 % "stayed to watch" (71.6 % swiped). Proxy from the API = engagedViews / views
+(YouTube Analytics `v2/reports`, `dimensions=video`, metrics `views,engagedViews`; ~2 days lag). Per Short to 10 Dec:
+Neelkanth 58 %, Ganesh parikrama 55 %, Surya guru 39 %, Sanjeevani 38 %, Haathi 36 %, Chandrashekhar 36 %,
+Durvasa 34 %, Narad 28 %, Ashwatthama 23 %. The two best OPENED ON A SCENE ALREADY HAPPENING (a giant poison cloud over
+the ocean with devas/asuras fleeing; Kartikeya flying round the earth while Ganesh walks round his parents). The worst
+opened on a POSED PORTRAIT (one character standing still, facing the camera) under a big 2-line title: in the feed
+that reads as a poster/thumbnail, "nothing is happening", and people swipe in the first second. (Caveat: the big-reach
+Shorts also reach colder viewers, which lowers the rate, so treat this as a test, not a proven fact.)
+Rules for the next 5 Shorts (22–26), then compare their engagedViews/views with the list above and tell Akshita:
+- Frame 1 = the most dramatic MOMENT of the story, mid-action, with 2+ characters or a big event (e.g. Narad staring into
+  the water at his monkey reflection while the swayamvar crowd laughs; Jambavan and Krishna locked in combat in the cave),
+  NOT a portrait of one character facing the camera. Something must visibly move in the first 0.5 s (a fall, a strike,
+  a flying figure, a splash), on top of the punch-in. Keep the deity close-up rule by using it in the reveal instead.
+- On-screen hook text: ONE line, ≤ 16 characters, size ~100, at y≈240 (template `hook_title`), e.g. "नारद का बंदर मुख?".
+  The spoken hook says the SAME words first (no mismatch between what is read and what is heard), and its first 2–3
+  words are the strangest image ("बंदर का मुख… नारद मुनि का?"), never a name + "ने" lead-in like "विष्णु जी ने…".
+- First cut by ~2.0 s (hook line ≤ 2 s), so the picture changes before the viewer decides.
+- Everything else (length, 6 scenes, सीख, silent looping outro, cover lines) stays as v3. The outro still redraws the
+  hook scene so the loop is seamless.
+
 ### v2 background (27 Nov 2026)
 
 Why this format (channel data, Nov 2026): 94 % of views come from the Shorts feed, and 54 % of viewers swiped
@@ -136,9 +157,9 @@ contradiction, told fast (~45 s), beat well-known stories told slowly.
   `atempo`. Write "सबस्क्राइब" (not "सब्सक्राइब", which it says as "sub-sa-kraib"); if another word comes out
   wrong, add a spelling fix to `FIX` in `engine/voice.py`.
 - `render.py`:
-  - FRAME 1 RULE: `hook_scene()` draws the mystery thing big (filling most of the screen), bright, in
-    motion; `hook_title()` draws the 2-line question (≤ 14 characters per line) at full opacity from frame 1,
-    with "?" marks. No dark/night opening, no fade-in, no blink on frame 1 (`blink_off`).
+  - FRAME 1 RULE (updated 10 Dec 2026, see "v4 hook" above): `hook_scene()` draws the story's most dramatic
+    moment already happening, big, bright, in motion (not a posed portrait); `hook_title()` draws ONE line
+    (≤ 16 characters) at full opacity from frame 1, with "?" marks. No dark/night opening, no fade-in, no blink on frame 1 (`blink_off`).
   - `s_outro` draws `hook_scene()` + the SUBSCRIBE button and ends with `hook_title()` faded back in, so the
     last frame equals frame 1 (loop). Keep that structure.
   - Every scene: one big 1–3 word label at the top (e.g. "मगरमच्छ!", "हे नारायण!"), shown from the start

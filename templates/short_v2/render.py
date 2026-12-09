@@ -101,7 +101,8 @@ def qmarks(c, t, d=0.0):
     draw_img(c, q, 140, 520 + math.sin(t * 5 + 1) * 12, a, 0.6 + 0.2 * a)
 
 def hook_scene(c, t):
-    """HOOK RULE: the mystery thing fills the screen, bright, moving from frame 1."""
+    """HOOK RULE (v4, 10 Dec 2026): the story's most dramatic MOMENT already happening (2+ characters or a big event),
+    bright, with visible motion in the first 0.5 s. Never a posed portrait of one character facing the camera."""
     trikut(c, t, 'dusk')
     light_rays(c, 330, 640, t, 0.9, col='#FFE7A8')
     x, gy, s = 980, 1560, 1.5
@@ -111,9 +112,9 @@ def hook_scene(c, t):
     water_front(c, 1330, t, 0.55, dark=0.1)
 
 def hook_title(c, t, a=1.0):
-    """big question text, fully visible on frame 1 (no fade-in)."""
-    draw_img(c, T('h1', 'हाथी कमल से', 120, fill=(255, 255, 255, 255), stroke=(20, 10, 40, 255), sw=12), W / 2, 240, a)
-    draw_img(c, T('h2', 'कैसे बचा?', 150, fill=(255, 214, 64, 255), stroke=(110, 30, 0, 255), sw=13), W / 2, 400, a)
+    """v4 (10 Dec 2026): ONE line, <= 16 characters, fully visible on frame 1 (no fade-in); the spoken hook starts
+    with these same words. Two big lines made frame 1 look like a poster/thumbnail."""
+    draw_img(c, T('h1', 'कमल से बचा हाथी?', 100, fill=(255, 214, 64, 255), stroke=(110, 30, 0, 255), sw=11), W / 2, 240, a)
 
 def s_hook(c, t, Tt, L):
     hook_scene(c, t)
