@@ -3,6 +3,7 @@
 This repo makes and publishes one vertical (1080×1920) Hindi moral-story YouTube Short a day
 for the channel **Kissa Aur Seekh** (@KissaAurSeekh). Owner: Akshita. Publishing is fully automatic,
 so quality checks below are mandatory.
+Frequency: ONE Short a day (Akshita, 10 Dec 2026: no second daily upload; don't propose it again).
 Weekly long videos are PAUSED (Akshita, 30 Nov 2026, again 6 Dec 2026: 32 and 4 views; all effort goes into the Shorts). See `long/LONG.md`.
 
 ## Daily run (do these in order)
