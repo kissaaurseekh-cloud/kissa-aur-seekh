@@ -1,5 +1,5 @@
 {
- "next_number": 21,
+ "next_number": 22,
  "published": [
   {
    "slug": "01_aakhri_ghar",
@@ -122,6 +122,12 @@
    "youtube_id": "7ul7RmI6yXo",
    "date": "2026-12-08",
    "note": "42 s length test; compare with 20-25 s Shorts around 15 Dec 2026"
+  },
+  {
+   "slug": "21_narad_bandar",
+   "title": "Vishnu Ji Ne Narad Ko Bandar Kyun Banaya? 🐒 नारद मोह की कथा #shorts",
+   "youtube_id": "rGJHSMjBOmE",
+   "date": "2026-12-09"
   }
  ],
  "queue": [],
