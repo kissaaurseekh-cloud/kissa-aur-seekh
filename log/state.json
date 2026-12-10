@@ -1,5 +1,5 @@
 {
- "next_number": 23,
+ "next_number": 24,
  "published": [
   {
    "slug": "01_aakhri_ghar",
@@ -128,6 +128,13 @@
    "title": "Vishnu Ji Ne Narad Ko Bandar Kyun Banaya? 🐒 नारद मोह की कथा #shorts",
    "youtube_id": "rGJHSMjBOmE",
    "date": "2026-12-09"
+  },
+  {
+   "slug": "23_jambavan_krishna",
+   "title": "Krishna Se 28 Din Yudh Kisne Kiya? 😳 जाम्बवान कथा #shorts",
+   "youtube_id": "6OJvZd-tdwQ",
+   "date": "2026-12-10",
+   "note": "v4 hook test #2 (frame 1 = fight in the cave). Sita haran (22) stays queued for 11 Dec."
   }
  ],
  "queue": [
