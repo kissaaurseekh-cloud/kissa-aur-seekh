@@ -135,43 +135,15 @@
    "youtube_id": "6OJvZd-tdwQ",
    "date": "2026-12-10",
    "note": "v4 hook test #2 (frame 1 = fight in the cave). Sita haran (22) stays queued for 11 Dec."
-  }
- ],
- "queue": [
+  },
   {
    "slug": "22_sita_shraap",
-   "not_before": "2026-12-11",
-   "note": "Narad follow-up, v4 hook test #1. Uploaded 10 Dec 3:30 AM IST as KUbN4GdShkU, deleted on Akshita's request (one Short a day); upload fresh on 11 Dec. videos/22_sita_shraap.mp4, _cover.jpg, _hi.srt and _en.srt are already built and checked: no rebuild needed (rebuild only if the mp4 is missing).",
-   "cover": [
-    "सीता हरण…",
-    "एक श्राप था?"
-   ],
    "title": "Sita Haran Ek Shraap Tha? 😳 Narad Muni Ka Shraap | राम कथा #shorts",
-   "description": "सीता हरण… एक श्राप था? 😳\nSita haran ek shraap tha? Narad Muni ka shraap aur Ram avatar ki katha\n\nVishnu Ji ne Narad Muni ka ghamand todne ke liye unhe bandar ka mukh diya tha. Swayamvar mein apmaan hone par gusse mein Narad Muni ne Bhagwan Vishnu ko shraap de diya. Aur Prabhu ne kya kiya? Is Ram katha mein jaaniye Sita haran, Ram Sita viyog aur vanar sena ka woh raaz jo Ramcharitmanas mein likha hai.\n\nSeekh: Jo apmaan bhi muskurakar seh le, wahi sach mein bada hai.\nKatha: Ramcharitmanas, Bal Kand (Narad moh, doha 136-137)\n\nKya Bhagwan ko shraap maanna chahiye tha? Comment mein batayein 🙏\nKissa Aur Seekh par roz milegi ek nayi bhakti katha. Kahani achhi lagi to Like, Share aur Subscribe zaroor karein!\n\n#sitaharan #ramayan #shorts #naradmuni #jaishriram #bhakti #kissaaurseekh",
-   "tags": [
-    "sita haran",
-    "sita haran story",
-    "narad muni shraap",
-    "narad muni ka shraap",
-    "सीता हरण",
-    "नारद श्राप",
-    "ram sita viyog",
-    "ram avatar kyun hua",
-    "ramcharitmanas katha",
-    "राम कथा",
-    "jai shri ram",
-    "ramayan story",
-    "hindu mythology",
-    "pauranik katha",
-    "bhakti katha",
-    "sanatan dharma",
-    "hindi katha",
-    "kissa aur seekh"
-   ],
-   "en_title": "Was Sita's Abduction a Curse? 😳 Narad Muni's Curse | Ramayan Story #shorts",
-   "en_description": "Was Sita's abduction a curse? 😳\nLord Vishnu gave Narad Muni a monkey's face to break his pride. Humiliated at the swayamvar, Narad cursed Vishnu: you too will be parted from your wife, and monkeys will be your only help. What did the Lord do? (Ramcharitmanas, Bal Kand)\nLesson: One who can bear even an insult with a smile is truly great.\n\n#sitaharan #ramayan #shorts #naradmuni #jaishriram #bhakti #kissaaurseekh",
-   "comment": "Kya Bhagwan ko Narad Muni ka shraap maanna chahiye tha? 🤔 Haan ya Na, comment mein likhiye 👇 Jai Shri Ram 🚩"
+   "youtube_id": "Iq4lxpoH6HM",
+   "date": "2026-12-11",
+   "note": "v4 hook test #1 (Narad follow-up; frame 1 = Ravan's chariot carrying Sita, Ram below)"
   }
  ],
+ "queue": [],
  "playlist_id": "PLD5ufVzMwbPM"
 }
