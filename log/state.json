@@ -1,5 +1,5 @@
 {
- "next_number": 24,
+ "next_number": 25,
  "published": [
   {
    "slug": "01_aakhri_ghar",
@@ -142,6 +142,13 @@
    "youtube_id": "Iq4lxpoH6HM",
    "date": "2026-12-11",
    "note": "v4 hook test #1 (Narad follow-up; frame 1 = Ravan's chariot carrying Sita, Ram below)"
+  },
+  {
+   "slug": "24_panchmukhi_hanuman",
+   "title": "Hanuman Ji Ne Paanch Mukh Kyun Liye? 😳 पंचमुखी हनुमान की कथा #shorts",
+   "youtube_id": "o4ANPI9dQck",
+   "date": "2026-12-12",
+   "note": "v4 hook test #4 (frame 1 = Panchmukhi Hanuman ji blowing at the five lamps in Patal, Ahiravan reeling)"
   }
  ],
  "queue": [],

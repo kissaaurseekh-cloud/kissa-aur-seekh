@@ -23,7 +23,7 @@ Full reasoning: Growth Plan doc (Claude Docs, "Kissa Aur Seekh – Growth Plan (
 | 6b | 10 Dec | Follow-up to the Narad hit: Narad's curse -> Sita haran, vanaras help Ram ji | सीता हरण… श्राप? | Ramcharitmanas, Bal Kand | done (22_sita_shraap) |
 | 17 | 10 Dec | Krishna's own end: Gandhari's curse, the hunter Jara's arrow (non-graphic, Krishna calm and smiling, returns to Vaikunth) | भगवान कृष्ण को तीर किसने मारा? | Mahabharat, Stri Parva + Mausal Parva | done (20_krishna_jara, 42 s length test, public 8 Dec) |
 | 12 | 11 Dec | Jambavan fights Krishna 28 days (Syamantak mani) | राम भक्त ने कृष्ण से युद्ध क्यों किया? | Bhagwat Puran, 10th Skandh | done (23_jambavan_krishna) |
-| 5 | 12 Dec | Panchmukhi Hanuman (Ahiravan) | हनुमान जी ने पाँच मुख क्यों लिए? | Ahiravan katha (folk Ramayan tradition) | todo |
+| 5 | 12 Dec | Panchmukhi Hanuman (Ahiravan) | हनुमान जी ने पाँच मुख क्यों लिए? | Ahiravan katha (folk Ramayan tradition) | done (24_panchmukhi_hanuman) |
 | 14 | 13 Dec | Parshuram after the Shiv dhanush breaks (Vivah Panchami 14 Dec) | धनुष टूटा, तो परशुराम क्यों भड़के? | Ramcharitmanas, Bal Kand | todo |
 | 18 | 14 Dec | Karna gives away his kavach-kundal to Indra disguised as a brahmin | कर्ण ने अपना कवच क्यों दे दिया? | Mahabharat, Van Parva (Kundalaharan) | todo |
 | 11 | 15 Dec | Hanuman frees Shani from Ravan | शनि देव हनुमान भक्तों को क्यों छोड़ते? | Folk katha | todo |
