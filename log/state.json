@@ -1,5 +1,5 @@
 {
- "next_number": 25,
+ "next_number": 26,
  "published": [
   {
    "slug": "01_aakhri_ghar",
@@ -149,6 +149,12 @@
    "youtube_id": "o4ANPI9dQck",
    "date": "2026-12-12",
    "note": "v4 hook test #4 (frame 1 = Panchmukhi Hanuman ji blowing at the five lamps in Patal, Ahiravan reeling)"
+  },
+  {
+   "slug": "25_parshuram_dhanush",
+   "title": "Ram Ji Par Farsa? Parshuram Kyun Bhadke 😳 परशुराम की कथा #shorts",
+   "youtube_id": "tk8_BtiDaig",
+   "date": "2026-12-13"
   }
  ],
  "queue": [],
