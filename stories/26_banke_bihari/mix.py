@@ -156,26 +156,35 @@ o,T,L=S['hook']
 put(fx,stinger(),o); drone(o,T,50,0.05); sparkle(o+0.1,84,7,0.06)
 flute([74,76,79,76],o+0.2,0.35,0.05)
 o,T,L=S['nidhivan']
-at=o+L[0][0]+(L[0][1]-L[0][0])*0.6
 drone(o,T,50,0.05); crickets(o,T,0.02)
-for k,m in enumerate([62,66,69,74,69,66]): put(mus,pluck(m,0.8,0.09),o+0.2+k*0.4)
-bell(at,0.13,880); sparkle(at+0.05,84,7,0.06)
+for k,m in enumerate([62,66,69,74,69,66,62,66,69,74]): put(mus,pluck(m,0.8,0.09),o+0.2+k*0.42)
+o,T,L=S['pukar']
+drone(o,T,50,0.05); put(mus,pad([50,57,62],T,0.03),o)
+o,T,L=S['prakat']
+at=o+L[0][0]+(L[0][1]-L[0][0])*0.35
+put(mus,pad([50,57,62,66],T,0.04),o); bell(at,0.13,880); sparkle(at+0.05,84,7,0.06); put(fx,riser(0.8,0.04),at-0.8)
+o,T,L=S['santo']
+put(mus,pad([47,54,59,62],T,0.035),o); flute([66,64,62,None,64,62,59],o+0.4,0.6,0.04)
 o,T,L=S['prarthana']
-put(mus,pad([50,57,62,66],T,0.04),o); flute([69,71,74,None,71,69],o+0.3,0.55,0.045)
+put(mus,pad([50,57,62,66],T,0.04),o); flute([69,71,74,None,71,69],o+0.3,0.5,0.04)
 o,T,L=S['reveal']
 mt=o+L[0][0]+(L[0][1]-L[0][0])*0.32
 put(mus,pad([50,57,62,66],T,0.04),o); put(fx,riser(0.9,0.05),mt-0.9)
 put(fx,kick(0.5,1.0,90,35,3),mt); sparkle(mt+0.05,84,7,0.07); bell(mt,0.15,880); shankh(mt+0.1,1.6,0.09,50)
 o,T,L=S['parda']
 drone(o,T,50,0.045); tabla(o+0.1,T-0.2,100,0.12)
-for k in range(3): bell(o+0.3+k*1.9,0.07,1320)
+o,T,L=S['darshan']
+put(mus,pad([50,57,62,66],T,0.04),o); bell(o+0.1,0.14,880); bell(o+1.2,0.1,1320); tabla(o+0.2,T-0.3,100,0.1)
 o,T,L=S['lesson']
 put(mus,pad([50,57,62,66],T,0.035),o); bell(o+0.05,0.12,880)
 flute([74,72,69,None,67,69],o+0.3,0.45,0.045)
 for it in L: put(fx,marimba(84,1.5,0.17)+marimba(91,1.5,0.07),o+it[0]-0.08)
+o,T,L=S['jai']
+put(mus,pad([50,57,62,66],T,0.04),o); tabla(o,T,120,0.14)
+jt=o+L[0][1]-0.3; bell(jt,0.18,880); bell(jt+0.25,0.14,1320); shankh(jt,1.4,0.08,50); sparkle(jt,84,7,0.07)
 o,T,L=S['outro']
 drone(o,T,50,0.05)
-pr=o+(L[0][0]+(L[0][1]-L[0][0])*0.7 if L else T*0.45); put(fx,tick(0.3,1500),pr); put(fx,marimba(96,1,0.2)+marimba(103,1,0.1),pr+0.08)
+pr=o+T*0.45; put(fx,tick(0.3,1500),pr); put(fx,marimba(96,1,0.2)+marimba(103,1,0.1),pr+0.08)
 # scene-change swish: kept very soft and dark (Akshita, 27 Nov 2026: the old 0.25 whoosh at every cut was too loud)
 def soft_swish(d=0.35,a=0.12):   # ~19 dB under the voice (old whoosh was only 4 dB under)
     t_=tt(d); return a*np.sin(np.pi*t_/d)**2*noise_band(d,1,24)

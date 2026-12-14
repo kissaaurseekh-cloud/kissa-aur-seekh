@@ -20,7 +20,7 @@ def build_timeline():
         # v2 pacing: voice starts on frame 1, tiny gaps; only the big moments get a breath
         lead = {'hook': 0.0}.get(sid, 0.05)
         gap = {'lesson': 0.15}.get(sid, 0.06)
-        tail = {'lesson': 0.4, 'reveal': 0.3, 'ram': 0.2, 'hook': 0.25}.get(sid, 0.12)
+        tail = {'lesson': 0.4, 'reveal': 0.3, 'jai': 0.5, 'hook': 0.25, 'santo': 0.2, 'pukar': 0.2}.get(sid, 0.12)
         if not lines:   # v3 (2 Dec 2026): silent outro = ~1.2 s Subscribe button over the hook picture, then loop
             tl.append((sid, 1.2, [])); continue
         t = lead; L = []
@@ -828,14 +828,82 @@ def devotees(c, t):
     for i, (x, col) in enumerate(((170, '#FF8F00'), (380, '#E91E63'), (620, '#FFC107'), (860, '#7B1FA2'))):
         listener(c, x + 4 * math.sin(t * 2 + i), 1500, 0.8, col, shawl=None)
 
+
+def bihari_darshan(c, t, petals=True):
+    """Shri Banke Bihari ji as in the Vrindavan temple: shyam (black) vigrah seen close, big lotus eyes, gold tilak,
+    tall jewelled mukut with the chandrika (peacock feather) tilted to one side, flute, rich poshak heaped with
+    marigold/rose/mogra garlands, on a silver singhasan under the gold arch, lamps and petals."""
+    shrine(c, t)
+    glow(c, 540, 760, 640, '#FFE7A8', 0.45)
+    light_rays(c, 540, 700, t, 0.3, col='#FFF3B0')
+    # silver singhasan back
+    sb = skia.Path(); sb.moveTo(230, 1290); sb.lineTo(230, 720); sb.quadTo(230, 470, 540, 450); sb.quadTo(850, 470, 850, 720); sb.lineTo(850, 1290); sb.close()
+    c.drawPath(sb, P(C('#C9CED8'))); c.drawPath(sb, P(C('#8A92A6'), 8))
+    for k in range(9):
+        a = math.pi * (1.05 + 0.9 * k / 8); c.drawCircle(540 + 290 * math.cos(a), 740 + 270 * math.sin(a), 16, P(C('#EEF1F6')))
+    cx, cy, r = 540, 720, 150
+    # poshak (body) with embroidery
+    ps = skia.Path(); ps.moveTo(cx - 150, cy + 120); ps.quadTo(cx - 290, cy + 380, cx - 260, 1290); ps.lineTo(cx + 260, 1290); ps.quadTo(cx + 290, cy + 380, cx + 150, cy + 120); ps.close()
+    c.drawPath(ps, P(C('#F06292')))
+    for k in range(5): c.drawLine(cx - 250 + k * 5, 1250 - k * 40, cx + 250 - k * 5, 1250 - k * 40, P(C(GOLD), 7))
+    for k in range(18):
+        x = cx - 200 + (k % 6) * 80; y = 950 + (k // 6) * 90
+        c.drawCircle(x, y, 9, P(C(GOLD)))
+    # garlands heaped on the chest
+    for j, (rx, ry, cols, rr) in enumerate(((170, 330, ('#FF8F00', '#FFB300'), 22), (140, 260, ('#E53935', '#FFFFFF'), 18), (110, 190, ('#FFFFFF', '#FFF9C4'), 14))):
+        for i in range(19):
+            a = math.pi * (0.06 + 0.88 * i / 18)
+            c.drawCircle(cx + rx * math.cos(a), cy + 110 + ry * math.sin(a) * 0.9, rr, P(C(cols[i % 2])))
+    # hands + flute across the chest
+    c.drawLine(cx - 160, cy + 330, cx + 240, cy + 250, P(C('#8D5A1C'), 20))
+    for k in range(5): c.drawCircle(cx - 40 + k * 45, cy + 306 - k * 9, 4, P(C('#3E2208')))
+    for hx_, hy_ in ((cx - 80, cy + 316), (cx + 130, cy + 272)):
+        c.drawOval(skia.Rect(hx_ - 34, hy_ - 26, hx_ + 34, hy_ + 26), P(C('#1E1E2A')))
+        c.drawLine(hx_ - 30, hy_ + 10, hx_ + 30, hy_ + 10, P(C(GOLD), 8))
+    # face: black vigrah
+    c.drawCircle(cx, cy, r, P(C('#1C1C26')))
+    c.drawArc(skia.Rect(cx - r * .85, cy - r * .85, cx + r * .85, cy + r * .85), 200, 55, False, P(C('#4A4A60', 150), 10))
+    for sx in (-1, 1):   # big lotus eyes with white and gold-lined lids
+        ex, ey = cx + sx * 62, cy - 10
+        e = skia.Path(); e.moveTo(ex - 48, ey + 4); e.quadTo(ex, ey - 46, ex + 48, ey - 4 * sx * 0 - 2); e.quadTo(ex, ey + 34, ex - 48, ey + 4)
+        c.drawPath(e, P(C('#FFFFFF')))
+        c.drawCircle(ex + sx * 2, ey - 4, 19, P(C('#0A0A10'))); c.drawCircle(ex + sx * 2 + 6, ey - 11, 6, P(C('#FFFFFF')))
+        c.drawPath(e, P(C(GOLD), 4))
+    # gold tilak (urdhva pundra) + red dot, small nose and red lips
+    tp = skia.Path(); tp.moveTo(cx - 22, cy - 120); tp.lineTo(cx - 14, cy - 60); tp.quadTo(cx, cy - 48, cx + 14, cy - 60); tp.lineTo(cx + 22, cy - 120)
+    c.drawPath(tp, P(C('#FFC107'), 9)); c.drawCircle(cx, cy - 72, 7, P(C('#D50000')))
+    c.drawLine(cx, cy + 10, cx - 6, cy + 46, P(C('#3A3A50'), 5))
+    lp = skia.Path(); lp.moveTo(cx - 34, cy + 76); lp.quadTo(cx, cy + 100, cx + 34, cy + 76); lp.quadTo(cx, cy + 86, cx - 34, cy + 76)
+    c.drawPath(lp, P(C('#D32F2F')))
+    c.drawCircle(cx + 18, cy + 58, 7, P(C('#FFFFFF')))   # heera (diamond) under the nose
+    for sx in (-1, 1):   # big kundal
+        c.drawCircle(cx + sx * 150, cy + 40, 28, P(C('#FFC107'))); c.drawCircle(cx + sx * 150, cy + 40, 11, P(C('#E53935')))
+        for k in range(3): c.drawCircle(cx + sx * 150, cy + 80 + k * 20, 7, P(C('#FFFFFF')))
+    # tall jewelled mukut + side chandrika
+    mk = skia.Path(); mk.moveTo(cx - 170, cy - 95); mk.lineTo(cx - 150, cy - 230); mk.quadTo(cx, cy - 330, cx + 150, cy - 230); mk.lineTo(cx + 170, cy - 95); mk.quadTo(cx, cy - 150, cx - 170, cy - 95)
+    c.drawPath(mk, P(C('#FFB300'))); c.drawPath(mk, P(C('#8A5A10'), 5))
+    for k in range(7):
+        x = cx - 120 + k * 40; c.drawCircle(x, cy - 150 - 30 * math.sin(math.pi * k / 6), 13, P(C(['#E53935', '#43A047', '#1E88E5'][k % 3])))
+    for k in range(9): c.drawCircle(cx - 160 + k * 40, cy - 104 - 8 * math.sin(math.pi * k / 8), 7, P(C('#FFFFFF')))
+    c.drawCircle(cx, cy - 250, 22, P(C('#E53935'))); c.drawCircle(cx, cy - 250, 22, P(C(GOLD), 5))
+    feather(c, cx - 120, cy - 210, 1.5, -28 + 3 * math.sin(t * 1.5))
+    for k in range(6):   # pearl strings hanging from the mukut
+        x = cx - 175 + k * 6 if k < 3 else cx + 175 - (k - 3) * 6
+        c.drawLine(x, cy - 95, x, cy - 20, P(C('#FFFFFF'), 4))
+    # lamps
+    for x in (170, 910):
+        c.drawOval(skia.Rect(x - 45, 1250, x + 45, 1290), P(C(GOLD)))
+        fl = 1 + 0.12 * math.sin(t * 9 + x)
+        glow(c, x, 1215, 70, '#FFB74D', 0.7)
+        f = skia.Path(); f.moveTo(x, 1250 - 50 * fl); f.quadTo(x + 18, 1235, x, 1250); f.quadTo(x - 18, 1235, x, 1250 - 50 * fl); c.drawPath(f, P(C('#FFD54F')))
+    if petals: petals_fall(c, t, 0.9)
+
 # ---------- scenes ----------
 def couple(c, t, cx=540, gy=1300, s=0.78, gap=170, a=1.0):
     radha(c, cx - gap, gy, s, t, aura=0.7 * a, look=0.8)
     krishna(c, cx + gap, gy, s, t, aura=0.7 * a, look=-0.8, tribhang=0.6)
 
 def hook_scene(c, t):
-    """HOOK (v4): Radha ji and Krishna drawing together in a swirl of golden light in Nidhivan at night (the moment they
-    become one), Haridas ji singing in the foreground, fireflies and petals moving."""
     nidhivan_bg(c, t, 0.8)
     swirl(c, 540, 760, t, 1.0, 360)
     g = 150 + 25 * math.sin(t * 2.5)
@@ -857,74 +925,103 @@ def s_hook(c, t, Tt, L):
     else:
         hook_title(c, t); qmarks(c, t, 0.2, pos=((985, 520), (95, 520)))
 
-def appear_time(L): return L[0][0] + (L[0][1] - L[0][0]) * 0.6
-
-def s_nidhivan(c, t, Tt, L):
-    """Haridas ji singing with eyes closed; Radha-Krishna appear in light behind him (at 'प्रकट')."""
-    at = appear_time(L)
-    nidhivan_bg(c, t, clamp((t - at) / 0.5))
-    k = ease(clamp((t - at) / 0.5))
-    if k > 0:
-        glow(c, 680, 820, 500, '#FFF3B0', 0.8 * (1 - abs(k - 0.5)) + 0.3 * k)
-        c.saveLayerAlpha(None, int(255 * k)); couple(c, t, 700, 1180, 0.6, 120); c.restore()
-    haridas(c, 270, 1340, 0.82, t, arms='veena', sing=True)
-    for j in range(4):   # music notes rising
+def notes(c, t, x0=330, y0=760):
+    for j in range(4):
         q = (t * 0.6 + j * 0.25) % 1.0
-        nx, ny = 330 + 120 * q + 30 * math.sin(t * 3 + j), lerp(760, 380, q); na = int(255 * (1 - q))
+        nx, ny = x0 + 120 * q + 30 * math.sin(t * 3 + j), lerp(y0, y0 - 380, q); na = int(255 * (1 - q))
         c.drawOval(skia.Rect(nx - 22, ny - 14, nx + 22, ny + 14), P(C('#FFE69A', na)))
         c.drawLine(nx + 19, ny, nx + 19, ny - 70, P(C('#FFE69A', na), 7)); c.drawLine(nx + 19, ny - 70, nx + 44, ny - 50, P(C('#FFE69A', na), 7))
+
+def s_nidhivan(c, t, Tt, L):
+    nidhivan_bg(c, t)
+    haridas(c, 460, 1340, 0.95, t, arms='veena', sing=True)
+    notes(c, t, 560, 720)
     label(c, 'l_n', 'निधिवन', t, 150, fill=(255, 236, 200, 255), stroke=(120, 30, 0, 255), y=200)
 
+def s_pukar(c, t, Tt, L):
+    """close on Haridas ji, eyes open, looking up and calling; a first glow starts in the sky."""
+    nidhivan_bg(c, t, 0.3 + 0.3 * clamp(t / Tt))
+    glow(c, 820, 420, 300, '#FFF3B0', 0.3 + 0.3 * clamp(t / Tt))
+    haridas(c, 470, 1820, 1.45, t, arms='namaste', sing=sp(L, 0, t), closed=False, look=0.6)
+    label(c, 'l_pu', 'हे श्यामा-श्याम!', t, 120, fill=(255, 236, 200, 255), stroke=(120, 30, 0, 255), y=200)
+
+def s_prakat(c, t, Tt, L):
+    at = L[0][0] + (L[0][1] - L[0][0]) * 0.35
+    nidhivan_bg(c, t, clamp((t - at) / 0.5))
+    k = ease(clamp((t - at) / 0.6))
+    glow(c, 680, 820, 520, '#FFF3B0', 0.25 + 0.6 * k * (1.3 - k))
+    if k > 0:
+        c.saveLayerAlpha(None, int(255 * k)); swirl(c, 690, 760, t * 0.6, 0.6, 280); couple(c, t, 700, 1260, 0.66, 130); c.restore()
+    haridas(c, 210, 1350, 0.75, t, arms='namaste', sing=False, closed=False, look=1)
+    label(c, 'l_pk', 'प्रकट!', t, 160, fill=(255, 214, 64, 255), stroke=(130, 20, 0, 255), y=200)
+
+def s_santo(c, t, Tt, L):
+    """Haridas ji speaks humbly to the Divine Couple; gold ornaments shimmer and fade above Radha ji."""
+    nidhivan_bg(c, t, 0.9)
+    couple(c, t, 680, 1260, 0.66, 130)
+    for j in range(5):   # ornaments he cannot afford: glinting, fading
+        a_ = 0.5 + 0.5 * math.sin(t * 2 + j)
+        x = 470 + j * 80; y = 470 + 30 * math.sin(t * 1.5 + j)
+        c.drawCircle(x, y, 24, P(C('#FFC107', int(220 * a_)), 7)); sparkle(c, x + 14, y - 14, 14, a_, '#FFFFFF')
+    haridas(c, 210, 1350, 0.75, t, arms='namaste', sing=sp(L, 0, t), closed=False, look=1)
+    label(c, 'l_s', 'मैं तो संत हूँ', t, 120, fill=(255, 236, 200, 255), stroke=(120, 30, 0, 255), y=200)
+
 def s_prarthana(c, t, Tt, L):
-    """Haridas ji with folded hands prays to the Divine Couple, who stand in light; disciples behind see only light."""
     nidhivan_bg(c, t, 0.9)
     swirl(c, 660, 760, t * 0.6, 0.6, 300)
-    couple(c, t, 680, 1250, 0.68, 140)
+    couple(c, t, 680, 1250, 0.68, 140 - 30 * ease(clamp(t / Tt)))
     haridas(c, 230, 1360, 0.8, t, arms='namaste', sing=sp(L, 0, t), closed=False, look=1)
     label(c, 'l_p', 'प्रार्थना', t, 150, fill=(255, 236, 200, 255), stroke=(120, 30, 0, 255), y=200)
 
 def merge_time(L): return L[0][0] + (L[0][1] - L[0][0]) * 0.32
 
 def s_reveal(c, t, Tt, L):
-    """the two draw together into one blaze of light -> Shri Banke Bihari ji, close-up (deity close-up rule)."""
     mt = merge_time(L)
     nidhivan_bg(c, t, 1.0)
     if t < mt:
         q = ease(clamp(t / mt))
         swirl(c, 540, 760, t * 1.5, 1.0, 340 - 160 * q)
         a = 1 - 0.5 * q
-        c.saveLayerAlpha(None, int(255 * a)); couple(c, t, 540, 1300, 0.8, lerp(170, 10, q)); c.restore()
+        c.saveLayerAlpha(None, int(255 * a)); couple(c, t, 540, 1300, 0.8, lerp(110, 10, q)); c.restore()
         glow(c, 540, 760, 200 + 300 * q, '#FFF6D0', 0.4 + 0.5 * q)
     else:
         u = t - mt; k = ease(clamp(u / 0.5))
         light_rays(c, 540, 700, t, 0.6 * k, col='#FFF3B0')
         glow(c, 540, 700, 650, '#FFE7A8', 0.45)
-        krishna(c, 540, 1930, 1.45 * (0.92 + 0.08 * k), t, aura=1.0, skin=BSKIN, dress='#E91E63', line='#05040C',
-                tribhang=1.0, heavy=True)
+        krishna(c, 540, 1930, 1.45 * (0.92 + 0.08 * k), t, aura=1.0, skin=BSKIN, dress='#E91E63', line='#05040C', tribhang=1.0, heavy=True)
         glow(c, 540, 700, 700, '#FFFFFF', 0.9 * clamp(1 - u / 0.4))
         petals_fall(c, t, k)
     label(c, 'l_r', 'बांके बिहारी!', t, 140, fill=(255, 214, 64, 255), stroke=(130, 20, 0, 255), y=200)
 
 def s_parda(c, t, Tt, L):
-    """the temple: Bihari ji in the sanctum; the curtain closes and opens again and again; devotees with raised hands."""
     shrine(c, t)
     krishna(c, 540, 1300, 0.95, t, aura=0.6, skin=BSKIN, dress='#E91E63', line='#05040C', tribhang=1.0, heavy=True)
-    ph = (t / 1.9) % 1.0   # closes ~every 1.9 s
+    ph = (t / 1.9) % 1.0
     k = ease(clamp((ph - 0.6) / 0.12)) * ease(clamp((0.98 - ph) / 0.12)) if ph > 0.6 else 0.0
     curtain(c, k, t)
     devotees(c, t)
     label(c, 'l_pd', 'पर्दा!', t, 160, fill=(255, 214, 64, 255), stroke=(130, 20, 0, 255), y=200)
 
+def s_darshan(c, t, Tt, L):
+    """the real temple darshan form; the curtain opens at the start of the scene."""
+    bihari_darshan(c, t)
+    curtain(c, 1 - ease(clamp(t / 0.6)), t)
+    label(c, 'l_d', 'श्री बांके बिहारी', t, 120, fill=(255, 214, 64, 255), stroke=(130, 20, 0, 255), y=200)
+
 def s_lesson(c, t, Tt, L):
-    shrine(c, t)
-    krishna(c, 540, 1660, 1.05, t, aura=0.8, skin=BSKIN, dress='#E91E63', line='#05040C', tribhang=1.0, heavy=True)
-    petals_fall(c, t, 0.8)
-    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(60, 70, 1020, 560), 40, 40), P(C('#FFF8EC', 240)))
-    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(60, 70, 1020, 560), 40, 40), P(C('#C2185B'), 6))
-    draw_img(c, T('seekh', 'सीख', 100, fill=(194, 24, 91, 255), stroke=(0, 0, 0, 0), sw=0), W / 2, 160, 1)
+    bihari_darshan(c, t)
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(60, 1370, 1020, 1800), 40, 40), P(C('#FFF8EC', 240)))
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(60, 1370, 1020, 1800), 40, 40), P(C('#C2185B'), 6))
+    draw_img(c, T('seekh', 'सीख', 90, fill=(194, 24, 91, 255), stroke=(0, 0, 0, 0), sw=0), W / 2, 1450, 1)
     if L:
         a = ease((t - L[-1][0] + .15) / .25)
-        draw_img(c, T(('ls', 1), L[-1][2], 70, maxw=860, fill=(40, 30, 60, 255), stroke=(0, 0, 0, 0), sw=0), W / 2, 380, a)
+        draw_img(c, T(('ls', 1), L[-1][2], 66, maxw=860, fill=(40, 30, 60, 255), stroke=(0, 0, 0, 0), sw=0), W / 2, 1630, a)
+
+def s_jai(c, t, Tt, L):
+    bihari_darshan(c, t)
+    k = ease(clamp((t - (L[0][1] - 0.5)) / 0.3))
+    glow(c, 540, 720, 500, '#FFF6D0', 0.35 * k)
+    draw_img(c, T('jai', 'जय जय श्री राधे!', 110, fill=(255, 214, 64, 255), stroke=(130, 20, 0, 255), sw=11), W / 2, 200, 1)
 
 def icon(c, kind, x, y, col='#FFFFFF'):
     p = P(C(col))
@@ -942,29 +1039,25 @@ def icon(c, kind, x, y, col='#FFFFFF'):
         bl.quadTo(x + 20, y - 32, x + 22, y - 8); bl.quadTo(x + 22, y + 8, x + 28, y + 18); bl.close()
         c.drawPath(bl, p); c.drawCircle(x, y + 26, 8, p); c.drawCircle(x, y - 36, 5, p)
 
+
 def s_outro(c, t, Tt, L):
-    """silent ~1.2 s outro (v3) drawn over the HOOK picture, so the video loops straight back into the question."""
-    hook_scene(c, t - Tt)   # scene clock ends at the hook's frame-1 state (seamless loop)
-    k = ease(t / .25) * clamp((Tt - 0.15 - t) / 0.3)   # button pops in, then fades out before the loop
+    """silent ~1.2 s Subscribe button over Bihari ji's darshan (Akshita: end on the real darshan form, no loop)."""
+    bihari_darshan(c, t)
+    draw_img(c, T('jai', 'जय जय श्री राधे!', 110, fill=(255, 214, 64, 255), stroke=(130, 20, 0, 255), sw=11), W / 2, 200, 1)
+    k = ease(t / .25)
     c.saveLayerAlpha(None, int(255 * k))
-    c.save(); c.translate(W / 2, 560); c.scale(0.85 + 0.15 * k, 0.85 + 0.15 * k)
-    press = L[0][0] + (L[0][1] - L[0][0]) * 0.7 if L else Tt * 0.45; done = t > press
+    c.save(); c.translate(W / 2, 1500); c.scale(0.85 + 0.15 * k, 0.85 + 0.15 * k)
+    press = Tt * 0.45; done = t > press
     c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-330, -80, 330, 80), 80, 80), P(C('#7A7A7A' if done else '#E53935')))
     c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-330, -80, 330, 80), 80, 80), P(C('#FFFFFF'), 6))
     icon(c, 'sub', -230, 0)
     c.restore()
     lab = 'SUBSCRIBED' if done else 'SUBSCRIBE'
-    draw_img(c, T(('btn', lab), lab, 64, stroke=(0, 0, 0, 0), sw=0), W / 2 + 40, 564, k)
-    if done and t < press + .6:
-        q = (t - press) / .6
-        for j in range(6):
-            ang = j * math.pi / 3
-            sparkle(c, W / 2 + 300 + math.cos(ang) * 90 * q, 560 + math.sin(ang) * 70 * q, 16, 1 - q)
+    draw_img(c, T(('btn', lab), lab, 64, stroke=(0, 0, 0, 0), sw=0), W / 2 + 40, 1504, k)
     c.restore()
-    # fade the button out in the last 0.3 s so the final frame == hook picture (seamless loop)
-    hook_title(c, t, clamp((t - (Tt - 0.45)) / 0.3))
 
-FN = dict(hook=s_hook, nidhivan=s_nidhivan, prarthana=s_prarthana, reveal=s_reveal, parda=s_parda, lesson=s_lesson, outro=s_outro)
+FN = dict(hook=s_hook, nidhivan=s_nidhivan, pukar=s_pukar, prakat=s_prakat, santo=s_santo, prarthana=s_prarthana,
+          reveal=s_reveal, parda=s_parda, darshan=s_darshan, lesson=s_lesson, jai=s_jai, outro=s_outro)
 
 def grade(c):
     """devotional look (30 Nov 2026): slight warm tint + dark-amber vignette, so scenes read as katha, not a kids' cartoon."""
@@ -977,7 +1070,7 @@ def frame(sid, t, Tt, L):
     surf = skia.Surface(W, H); c = surf.getCanvas()
     # v2: something always moves - punch-in on the hook, slow push-in on every other scene, hard cuts (no black fades)
     z = 1 + 0.10 * (1 - ease(t / 0.35)) if sid == 'hook' else 1 + 0.05 * t / max(Tt, .1)
-    if sid == 'outro': z = 1 + 0.10 * ease(clamp((t - (Tt - 0.35)) / 0.35))   # zoom back to the hook's punch-in so the loop is seamless
+    if sid == 'outro': z = 1.0   # zoom back to the hook's punch-in so the loop is seamless
     c.save(); c.translate(W / 2, 800); c.scale(z, z); c.translate(-W / 2, -800)
     FN[sid](c, t, Tt, L)
     c.restore()
@@ -1001,8 +1094,8 @@ if __name__ == '__main__':
         for sid, Tt, L in tl:
             for tt in ((L[0][0] + 0.8, L[-1][1] - 0.2) if L else (0.4, Tt - 0.05)):
                 ims.append(Image.fromarray(frame(sid, tt, Tt, L)).convert('RGB').resize((270, 480)))
-        sheet = Image.new('RGB', (270 * 5, 480 * 4))
-        for i, im in enumerate(ims): sheet.paste(im, ((i % 5) * 270, (i // 5) * 480))
+        sheet = Image.new('RGB', (270 * 6, 480 * 4))
+        for i, im in enumerate(ims): sheet.paste(im, ((i % 6) * 270, (i // 6) * 480))
         sheet.save('sheet.jpg', quality=85); print('total', sum(x[1] for x in tl))
     else:
         which = sys.argv[2:] or [s for s, _, _ in tl]
