@@ -25,9 +25,10 @@ Full reasoning: Growth Plan doc (Claude Docs, "Kissa Aur Seekh – Growth Plan (
 | 12 | 11 Dec | Jambavan fights Krishna 28 days (Syamantak mani) | राम भक्त ने कृष्ण से युद्ध क्यों किया? | Bhagwat Puran, 10th Skandh | done (23_jambavan_krishna) |
 | 5 | 12 Dec | Panchmukhi Hanuman (Ahiravan) | हनुमान जी ने पाँच मुख क्यों लिए? | Ahiravan katha (folk Ramayan tradition) | done (24_panchmukhi_hanuman) |
 | 14 | 13 Dec | Parshuram after the Shiv dhanush breaks (Vivah Panchami 14 Dec) | धनुष टूटा, तो परशुराम क्यों भड़के? | Ramcharitmanas, Bal Kand | done (25_parshuram_dhanush) |
-| 18 | 14 Dec | Karna gives away his kavach-kundal to Indra disguised as a brahmin | कर्ण ने अपना कवच क्यों दे दिया? | Mahabharat, Van Parva (Kundalaharan) | todo |
-| 11 | 15 Dec | Hanuman frees Shani from Ravan | शनि देव हनुमान भक्तों को क्यों छोड़ते? | Folk katha | todo |
-| 13 | 16 Dec | Ardhanarishwar (Bhringi rishi) | शिव जी आधे पार्वती क्यों बने? | Shiv Puran | todo |
+| 26 | 14 Dec | Banke Bihari ji's prakatya (Prakatya Utsav 14 Dec; Akshita's request) | एक मूर्ति, दो भगवान? | Vrindavan / Haridasi tradition | done (26_banke_bihari) |
+| 18 | 15 Dec | Karna gives away his kavach-kundal to Indra disguised as a brahmin | कर्ण ने अपना कवच क्यों दे दिया? | Mahabharat, Van Parva (Kundalaharan) | todo |
+| 11 | 16 Dec | Hanuman frees Shani from Ravan | शनि देव हनुमान भक्तों को क्यों छोड़ते? | Folk katha | todo |
+| 13 | 17 Dec | Ardhanarishwar (Bhringi rishi) | शिव जी आधे पार्वती क्यों बने? | Shiv Puran | todo |
 | 4 | 18 Dec | Who else heard the Gita: Sanjay, Hanuman on Arjun's flag, Barbarik (Gita Jayanti 20 Dec) | अर्जुन के सिवा गीता किसने सुनी? | Mahabharat + tradition | todo |
 | 8 | 19 Dec | Makardhwaj, Hanuman ji's son (tell it gently) | ब्रह्मचारी हनुमान जी का पुत्र कैसे? | Ahiravan katha (folk) | todo |
 | 15 | 20 Dec | Ganesh breaks his tusk to keep writing the Mahabharat | गणेश जी ने अपना दाँत क्यों तोड़ा? | Mahabharat tradition | todo |
