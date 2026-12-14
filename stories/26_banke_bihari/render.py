@@ -829,74 +829,42 @@ def devotees(c, t):
         listener(c, x + 4 * math.sin(t * 2 + i), 1500, 0.8, col, shawl=None)
 
 
+
+# Akshita (14 Dec 2026): show Bihari ji ONLY in his real temple darshan form -> her photo, assets/img/banke_bihari_darshan.jpg
+_PH = None
+def _photo():
+    global _PH
+    if _PH is None:
+        im = Image.open(_os.path.join(_ENGINE, '..', 'assets', 'img', 'banke_bihari_darshan.jpg')).convert('RGBA')
+        _PH = skia.Image.fromarray(np.ascontiguousarray(np.array(im)), colorType=skia.kRGBA_8888_ColorType)
+    return _PH
+
+def bihari_photo(c, t, zoom=1.0, a=1.0, fy=760):
+    """the real darshan photo filling the frame, face (photo ~660,790) placed at (540, fy), slow drift."""
+    img = _photo(); s_ = W / img.width() * zoom
+    fx_, fy_ = 660, 790
+    x0 = 540 - fx_ * s_; y0 = fy - fy_ * s_
+    p = skia.Paint(AntiAlias=True); p.setAlphaf(clamp(a))
+    c.drawImageRect(img, skia.Rect.MakeXYWH(x0, y0, img.width() * s_, img.height() * s_), skia.SamplingOptions(skia.FilterMode.kLinear), p)
+
 def bihari_darshan(c, t, petals=True):
-    """Shri Banke Bihari ji as in the Vrindavan temple: shyam (black) vigrah seen close, big lotus eyes, gold tilak,
-    tall jewelled mukut with the chandrika (peacock feather) tilted to one side, flute, rich poshak heaped with
-    marigold/rose/mogra garlands, on a silver singhasan under the gold arch, lamps and petals."""
-    shrine(c, t)
-    glow(c, 540, 760, 640, '#FFE7A8', 0.45)
-    light_rays(c, 540, 700, t, 0.3, col='#FFF3B0')
-    # silver singhasan back
-    sb = skia.Path(); sb.moveTo(230, 1290); sb.lineTo(230, 720); sb.quadTo(230, 470, 540, 450); sb.quadTo(850, 470, 850, 720); sb.lineTo(850, 1290); sb.close()
-    c.drawPath(sb, P(C('#C9CED8'))); c.drawPath(sb, P(C('#8A92A6'), 8))
-    for k in range(9):
-        a = math.pi * (1.05 + 0.9 * k / 8); c.drawCircle(540 + 290 * math.cos(a), 740 + 270 * math.sin(a), 16, P(C('#EEF1F6')))
-    cx, cy, r = 540, 720, 150
-    # poshak (body) with embroidery
-    ps = skia.Path(); ps.moveTo(cx - 150, cy + 120); ps.quadTo(cx - 290, cy + 380, cx - 260, 1290); ps.lineTo(cx + 260, 1290); ps.quadTo(cx + 290, cy + 380, cx + 150, cy + 120); ps.close()
-    c.drawPath(ps, P(C('#F06292')))
-    for k in range(5): c.drawLine(cx - 250 + k * 5, 1250 - k * 40, cx + 250 - k * 5, 1250 - k * 40, P(C(GOLD), 7))
-    for k in range(18):
-        x = cx - 200 + (k % 6) * 80; y = 950 + (k // 6) * 90
-        c.drawCircle(x, y, 9, P(C(GOLD)))
-    # garlands heaped on the chest
-    for j, (rx, ry, cols, rr) in enumerate(((170, 330, ('#FF8F00', '#FFB300'), 22), (140, 260, ('#E53935', '#FFFFFF'), 18), (110, 190, ('#FFFFFF', '#FFF9C4'), 14))):
-        for i in range(19):
-            a = math.pi * (0.06 + 0.88 * i / 18)
-            c.drawCircle(cx + rx * math.cos(a), cy + 110 + ry * math.sin(a) * 0.9, rr, P(C(cols[i % 2])))
-    # hands + flute across the chest
-    c.drawLine(cx - 160, cy + 330, cx + 240, cy + 250, P(C('#8D5A1C'), 20))
-    for k in range(5): c.drawCircle(cx - 40 + k * 45, cy + 306 - k * 9, 4, P(C('#3E2208')))
-    for hx_, hy_ in ((cx - 80, cy + 316), (cx + 130, cy + 272)):
-        c.drawOval(skia.Rect(hx_ - 34, hy_ - 26, hx_ + 34, hy_ + 26), P(C('#1E1E2A')))
-        c.drawLine(hx_ - 30, hy_ + 10, hx_ + 30, hy_ + 10, P(C(GOLD), 8))
-    # face: black vigrah
-    c.drawCircle(cx, cy, r, P(C('#1C1C26')))
-    c.drawArc(skia.Rect(cx - r * .85, cy - r * .85, cx + r * .85, cy + r * .85), 200, 55, False, P(C('#4A4A60', 150), 10))
-    for sx in (-1, 1):   # big lotus eyes with white and gold-lined lids
-        ex, ey = cx + sx * 62, cy - 10
-        e = skia.Path(); e.moveTo(ex - 48, ey + 4); e.quadTo(ex, ey - 46, ex + 48, ey - 4 * sx * 0 - 2); e.quadTo(ex, ey + 34, ex - 48, ey + 4)
-        c.drawPath(e, P(C('#FFFFFF')))
-        c.drawCircle(ex + sx * 2, ey - 4, 19, P(C('#0A0A10'))); c.drawCircle(ex + sx * 2 + 6, ey - 11, 6, P(C('#FFFFFF')))
-        c.drawPath(e, P(C(GOLD), 4))
-    # gold tilak (urdhva pundra) + red dot, small nose and red lips
-    tp = skia.Path(); tp.moveTo(cx - 22, cy - 120); tp.lineTo(cx - 14, cy - 60); tp.quadTo(cx, cy - 48, cx + 14, cy - 60); tp.lineTo(cx + 22, cy - 120)
-    c.drawPath(tp, P(C('#FFC107'), 9)); c.drawCircle(cx, cy - 72, 7, P(C('#D50000')))
-    c.drawLine(cx, cy + 10, cx - 6, cy + 46, P(C('#3A3A50'), 5))
-    lp = skia.Path(); lp.moveTo(cx - 34, cy + 76); lp.quadTo(cx, cy + 100, cx + 34, cy + 76); lp.quadTo(cx, cy + 86, cx - 34, cy + 76)
-    c.drawPath(lp, P(C('#D32F2F')))
-    c.drawCircle(cx + 18, cy + 58, 7, P(C('#FFFFFF')))   # heera (diamond) under the nose
-    for sx in (-1, 1):   # big kundal
-        c.drawCircle(cx + sx * 150, cy + 40, 28, P(C('#FFC107'))); c.drawCircle(cx + sx * 150, cy + 40, 11, P(C('#E53935')))
-        for k in range(3): c.drawCircle(cx + sx * 150, cy + 80 + k * 20, 7, P(C('#FFFFFF')))
-    # tall jewelled mukut + side chandrika
-    mk = skia.Path(); mk.moveTo(cx - 170, cy - 95); mk.lineTo(cx - 150, cy - 230); mk.quadTo(cx, cy - 330, cx + 150, cy - 230); mk.lineTo(cx + 170, cy - 95); mk.quadTo(cx, cy - 150, cx - 170, cy - 95)
-    c.drawPath(mk, P(C('#FFB300'))); c.drawPath(mk, P(C('#8A5A10'), 5))
-    for k in range(7):
-        x = cx - 120 + k * 40; c.drawCircle(x, cy - 150 - 30 * math.sin(math.pi * k / 6), 13, P(C(['#E53935', '#43A047', '#1E88E5'][k % 3])))
-    for k in range(9): c.drawCircle(cx - 160 + k * 40, cy - 104 - 8 * math.sin(math.pi * k / 8), 7, P(C('#FFFFFF')))
-    c.drawCircle(cx, cy - 250, 22, P(C('#E53935'))); c.drawCircle(cx, cy - 250, 22, P(C(GOLD), 5))
-    feather(c, cx - 120, cy - 210, 1.5, -28 + 3 * math.sin(t * 1.5))
-    for k in range(6):   # pearl strings hanging from the mukut
-        x = cx - 175 + k * 6 if k < 3 else cx + 175 - (k - 3) * 6
-        c.drawLine(x, cy - 95, x, cy - 20, P(C('#FFFFFF'), 4))
-    # lamps
-    for x in (170, 910):
-        c.drawOval(skia.Rect(x - 45, 1250, x + 45, 1290), P(C(GOLD)))
+    c.drawRect(skia.Rect(0, 0, W, H), P(C('#1A0A06')))
+    bihari_photo(c, t, 1.0 + 0.02 * math.sin(t * 0.5), fy=830)
+    glow(c, 540, 760, 700, '#FFD58A', 0.12 + 0.05 * math.sin(t * 2))
+    for x in (90, 990):   # temple lamps flickering at the sides
         fl = 1 + 0.12 * math.sin(t * 9 + x)
-        glow(c, x, 1215, 70, '#FFB74D', 0.7)
-        f = skia.Path(); f.moveTo(x, 1250 - 50 * fl); f.quadTo(x + 18, 1235, x, 1250); f.quadTo(x - 18, 1235, x, 1250 - 50 * fl); c.drawPath(f, P(C('#FFD54F')))
+        glow(c, x, 1300, 110, '#FFB74D', 0.6)
+        f = skia.Path(); f.moveTo(x, 1330 - 60 * fl); f.quadTo(x + 20, 1315, x, 1335); f.quadTo(x - 20, 1315, x, 1330 - 60 * fl); c.drawPath(f, P(C('#FFD54F')))
+        c.drawOval(skia.Rect(x - 50, 1330, x + 50, 1370), P(C(GOLD)))
     if petals: petals_fall(c, t, 0.9)
+
+def curtain_full(c, k, t):
+    if k <= 0: return
+    for sx in (-1, 1):
+        w = 545 * k; x0 = 0 if sx < 0 else W - w
+        c.drawRect(skia.Rect(x0, 0, x0 + w, 1420), P(C('#B71C1C')))
+        for j in range(7): c.drawLine(x0 + w * (j + .5) / 7, 0, x0 + w * (j + .5) / 7 + 6 * math.sin(t * 3 + j), 1420, P(C('#7F0000'), 12))
+        c.drawRect(skia.Rect(x0, 1380, x0 + w, 1420), P(C(GOLD)))
 
 # ---------- scenes ----------
 def couple(c, t, cx=540, gy=1300, s=0.78, gap=170, a=1.0):
@@ -986,26 +954,25 @@ def s_reveal(c, t, Tt, L):
         glow(c, 540, 760, 200 + 300 * q, '#FFF6D0', 0.4 + 0.5 * q)
     else:
         u = t - mt; k = ease(clamp(u / 0.5))
-        light_rays(c, 540, 700, t, 0.6 * k, col='#FFF3B0')
-        glow(c, 540, 700, 650, '#FFE7A8', 0.45)
-        krishna(c, 540, 1930, 1.45 * (0.92 + 0.08 * k), t, aura=1.0, skin=BSKIN, dress='#E91E63', line='#05040C', tribhang=1.0, heavy=True)
+        bihari_photo(c, t, 1.2 - 0.18 * k, fy=830)
+        glow(c, 540, 760, 650, '#FFE7A8', 0.25)
         glow(c, 540, 700, 700, '#FFFFFF', 0.9 * clamp(1 - u / 0.4))
         petals_fall(c, t, k)
     label(c, 'l_r', 'बांके बिहारी!', t, 140, fill=(255, 214, 64, 255), stroke=(130, 20, 0, 255), y=200)
 
 def s_parda(c, t, Tt, L):
-    shrine(c, t)
-    krishna(c, 540, 1300, 0.95, t, aura=0.6, skin=BSKIN, dress='#E91E63', line='#05040C', tribhang=1.0, heavy=True)
+    bihari_darshan(c, t, petals=False)
     ph = (t / 1.9) % 1.0
     k = ease(clamp((ph - 0.6) / 0.12)) * ease(clamp((0.98 - ph) / 0.12)) if ph > 0.6 else 0.0
-    curtain(c, k, t)
+    curtain_full(c, k, t)
+    c.drawRect(skia.Rect(0, 1380, W, H), P(C('#1A0A06')))
     devotees(c, t)
     label(c, 'l_pd', 'पर्दा!', t, 160, fill=(255, 214, 64, 255), stroke=(130, 20, 0, 255), y=200)
 
 def s_darshan(c, t, Tt, L):
     """the real temple darshan form; the curtain opens at the start of the scene."""
     bihari_darshan(c, t)
-    curtain(c, 1 - ease(clamp(t / 0.6)), t)
+    curtain_full(c, 1 - ease(clamp(t / 0.6)), t)
     label(c, 'l_d', 'श्री बांके बिहारी', t, 120, fill=(255, 214, 64, 255), stroke=(130, 20, 0, 255), y=200)
 
 def s_lesson(c, t, Tt, L):
