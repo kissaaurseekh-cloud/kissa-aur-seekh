@@ -14,11 +14,12 @@ Weekly long videos are PAUSED (Akshita, 30 Nov 2026, again 6 Dec 2026: 32 and 4 
      (no build, no upload, no commit) and end quietly. ONE Short a day.
    - PUBLISH ONLY AT THE SCHEDULED TIME (Akshita, 14 Dec 2026): a Short made outside the scheduled run (e.g. a special
      one she asks for in chat) is uploaded as PRIVATE and put first in `queue` with its `youtube_id` and the steps
-     already done; the scheduled run then makes it public (step 6c) and logs it. Never set it public from a chat.
-     YouTube rejects `publishAt` on a video that was ever public, so don't rely on it.
+     already done. Best: also set `status.publishAt` = 7:00 PM IST of the target day (works only on a video that was
+     NEVER public) and mark "status_done"; the run then skips 6c, waits until YouTube has published it, posts the first
+     comment (comments fail on private videos) and logs it. Otherwise the run makes it public in 6c. Never set it public from a chat.
    - Skip any queue item whose `"not_before"` date (IST) is after today; it waits in the queue.
    - If `queue` is not empty, take the first item. If it has `"youtube_id"`, the video was already uploaded
-     as private: skip building and uploading, run steps 6c–6i with that id (skip any step the item marks done, e.g. "thumbnail_done", "playlist_done", "captions_done", "captions_en_done", "localizations_done", "comment_done"), then step 7. Otherwise build it with its `cover` lines.
+     as private: skip building and uploading, run steps 6c–6i with that id (skip any step the item marks done, e.g. "thumbnail_done", "playlist_done", "captions_done", "captions_en_done", "localizations_done", "status_done", "comment_done"), then step 7. Otherwise build it with its `cover` lines.
    - If `queue` is empty, make the next `todo` topic from `log/topics.md` (its rules are at the top of that file;
      mark it done there in the step-7 commit). Only when no topic fits, write a NEW story (next section).
      Either way the story goes in `stories/NN_slug/` (NN = `next_number`).
