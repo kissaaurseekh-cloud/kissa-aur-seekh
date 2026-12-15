@@ -26,7 +26,7 @@ Full reasoning: Growth Plan doc (Claude Docs, "Kissa Aur Seekh – Growth Plan (
 | 5 | 12 Dec | Panchmukhi Hanuman (Ahiravan) | हनुमान जी ने पाँच मुख क्यों लिए? | Ahiravan katha (folk Ramayan tradition) | done (24_panchmukhi_hanuman) |
 | 14 | 13 Dec | Parshuram after the Shiv dhanush breaks (Vivah Panchami 14 Dec) | धनुष टूटा, तो परशुराम क्यों भड़के? | Ramcharitmanas, Bal Kand | done (25_parshuram_dhanush) |
 | 26 | 14 Dec | Banke Bihari ji's prakatya (Prakatya Utsav 14 Dec; Akshita's request) | एक मूर्ति, दो भगवान? | Vrindavan / Haridasi tradition | done (26_banke_bihari) |
-| 18 | 15 Dec | Karna gives away his kavach-kundal to Indra disguised as a brahmin | कर्ण ने अपना कवच क्यों दे दिया? | Mahabharat, Van Parva (Kundalaharan) | todo |
+| 18 | 15 Dec | Karna gives away his kavach-kundal to Indra disguised as a brahmin | कर्ण ने अपना कवच क्यों दे दिया? | Mahabharat, Van Parva (Kundalaharan) | done (27_karna_kavach) |
 | 11 | 16 Dec | Hanuman frees Shani from Ravan | शनि देव हनुमान भक्तों को क्यों छोड़ते? | Folk katha | todo |
 | 13 | 17 Dec | Ardhanarishwar (Bhringi rishi) | शिव जी आधे पार्वती क्यों बने? | Shiv Puran | todo |
 | 4 | 18 Dec | Who else heard the Gita: Sanjay, Hanuman on Arjun's flag, Barbarik (Gita Jayanti 20 Dec) | अर्जुन के सिवा गीता किसने सुनी? | Mahabharat + tradition | todo |

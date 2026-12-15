@@ -1,5 +1,5 @@
 {
- "next_number": 27,
+ "next_number": 28,
  "published": [
   {
    "slug": "01_aakhri_ghar",
@@ -162,6 +162,13 @@
    "youtube_id": "57x66vma7uk",
    "date": "2026-12-14",
    "note": "Made in chat for Prakatya Utsav; uploaded private with publishAt 7:00 PM IST, went public on schedule; first comment posted by the 14 Dec run."
+  },
+  {
+   "slug": "27_karna_kavach",
+   "title": "Karna Ne Amar Kavach Daan Kyun Kiya? 😳 कर्ण कवच कुंडल कथा #shorts",
+   "youtube_id": "6TIOYUyJdF4",
+   "date": "2026-12-15",
+   "note": "v4 hook (frame 1 = Karna holding out the glowing kavach-kundal to Indra disguised as a brahmin at the noon ghat)"
   }
  ],
  "queue": [],
