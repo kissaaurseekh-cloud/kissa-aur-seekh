@@ -91,6 +91,17 @@ decides whether the Shorts feed pushes a video. Rules from now on:
   "Kya Ashwatthama aaj bhi zinda hai? 🤔 Haan ya Na, comment mein likhiye 👇" (easy to answer = more comments).
 - When a Short clearly beats the others, make a follow-up on the same theme within 1–3 days (topics.md has one ready).
 
+### 17 Dec 2026 correction (Akshita agreed): the topic does NOT decide it
+Data to 17 Dec: every Short either gets ~600–1,500 views on day 1 from the Shorts feed or almost none (Kumbhakarna 7,
+Shani drishti 10, Ravan Kailash 12, Hanuman chiranjeevi 1, Banke Bihari 71, Karna 5, Hanuman–Shani 2). Ravan Kailash and
+Hanuman chiranjeevi passed the topic test and still got nothing. The flops got 45 feed views in total (the hits ~5,000), and
+their few viewers watched as long as on the hits (55–95 % vs 61–70 %), so the feed never tested them; it is not the content.
+Hits and flops come in streaks (flops 3–4, 6–7, 14–16 Dec; hits 5 and 8–13 Dec). Keep the topic test and the v4 format
+anyway (good topics still win when tested), but don't rework the format after one or two flops.
+- NEVER delete and re-upload a Short (on 14 Dec Banke Bihari was uploaded 3 times in ~15 min with 2 deleted; the flop
+  streak started that day; repeated uploads may look like spam). Fix metadata, thumbnail or captions on the existing
+  video instead; if the video itself is broken, keep it private and make the fixed one the next day's Short.
+
 ### 8 Dec 2026: length test (Akshita)
 YouTube's channel assistant suggested going back to 45–60 s Shorts. Channel data (10 Nov–7 Dec) shows viewers leave after
 ~13–26 s whatever the length, but the long Shorts got more seconds watched per view (Ganesh 26 s vs Ashwatthama 14 s).
