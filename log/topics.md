@@ -28,7 +28,7 @@ Full reasoning: Growth Plan doc (Claude Docs, "Kissa Aur Seekh – Growth Plan (
 | 26 | 14 Dec | Banke Bihari ji's prakatya (Prakatya Utsav 14 Dec; Akshita's request) | एक मूर्ति, दो भगवान? | Vrindavan / Haridasi tradition | done (26_banke_bihari) |
 | 18 | 15 Dec | Karna gives away his kavach-kundal to Indra disguised as a brahmin | कर्ण ने अपना कवच क्यों दे दिया? | Mahabharat, Van Parva (Kundalaharan) | done (27_karna_kavach) |
 | 11 | 16 Dec | Hanuman frees Shani from Ravan | शनि देव हनुमान भक्तों को क्यों छोड़ते? | Folk katha | done (28_hanuman_shani) |
-| 13 | 17 Dec | Ardhanarishwar (Bhringi rishi) | शिव जी आधे पार्वती क्यों बने? | Shiv Puran | todo |
+| 13 | 17 Dec | Ardhanarishwar (Bhringi rishi) | शिव जी आधे पार्वती क्यों बने? | Shiv Puran | done (29_ardhanarishwar) |
 | 4 | 18 Dec | Who else heard the Gita: Sanjay, Hanuman on Arjun's flag, Barbarik (Gita Jayanti 20 Dec) | अर्जुन के सिवा गीता किसने सुनी? | Mahabharat + tradition | todo |
 | 8 | 19 Dec | Makardhwaj, Hanuman ji's son (tell it gently) | ब्रह्मचारी हनुमान जी का पुत्र कैसे? | Ahiravan katha (folk) | todo |
 | 15 | 20 Dec | Ganesh breaks his tusk to keep writing the Mahabharat | गणेश जी ने अपना दाँत क्यों तोड़ा? | Mahabharat tradition | todo |

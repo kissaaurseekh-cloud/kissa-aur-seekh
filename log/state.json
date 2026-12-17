@@ -1,5 +1,5 @@
 {
- "next_number": 29,
+ "next_number": 30,
  "published": [
   {
    "slug": "01_aakhri_ghar",
@@ -176,6 +176,13 @@
    "youtube_id": "gPw_ySdKyPY",
    "date": "2026-12-16",
    "note": "v4 hook (frame 1 = Hanuman ji smashing Shani Dev's chains in Ravan's dungeon); first comment, hi+en captions, en localization done"
+  },
+  {
+   "slug": "29_ardhanarishwar",
+   "title": "Shiv Ji Aadhe Parvati Kyun Bane? 😳 अर्धनारीश्वर की कथा #shorts",
+   "youtube_id": "9AwJKQXpzLs",
+   "date": "2026-12-17",
+   "note": "v4 hook (frame 1 = Ardhanarishwar on Kailash, Bhringi as a bee bouncing off the middle line); first comment, hi+en captions, en localization done"
   }
  ],
  "queue": [],
