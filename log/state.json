@@ -1,5 +1,5 @@
 {
- "next_number": 30,
+ "next_number": 31,
  "published": [
   {
    "slug": "01_aakhri_ghar",
@@ -183,6 +183,13 @@
    "youtube_id": "9AwJKQXpzLs",
    "date": "2026-12-17",
    "note": "v4 hook (frame 1 = Ardhanarishwar on Kailash, Bhringi as a bee bouncing off the middle line); first comment, hi+en captions, en localization done"
+  },
+  {
+   "slug": "30_gita_shrota",
+   "title": "Krishna Ki Gita Arjun Ke Siva Kisne Suni? 😳 गीता की कथा #shorts",
+   "youtube_id": "CEHfCmXGsAY",
+   "date": "2026-12-18",
+   "note": "v4 hook (frame 1 = Krishna speaking the Gita with glowing words to kneeling Arjun, Hanuman flag fluttering, armies behind); first comment, hi+en captions, en localization done"
   }
  ],
  "queue": [],
