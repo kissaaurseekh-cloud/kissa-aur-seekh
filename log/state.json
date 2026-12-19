@@ -1,5 +1,5 @@
 {
- "next_number": 31,
+ "next_number": 32,
  "published": [
   {
    "slug": "01_aakhri_ghar",
@@ -190,6 +190,13 @@
    "youtube_id": "CEHfCmXGsAY",
    "date": "2026-12-18",
    "note": "v4 hook (frame 1 = Krishna speaking the Gita with glowing words to kneeling Arjun, Hanuman flag fluttering, armies behind); first comment, hi+en captions, en localization done"
+  },
+  {
+   "slug": "31_makardhwaj",
+   "title": "Hanuman Ji Ka Putra Kaise? 😳 मकरध्वज की कथा #shorts",
+   "youtube_id": "bCrgzH0v_sk",
+   "date": "2026-12-19",
+   "note": "v4 hook (frame 1 = Hanuman ji and Makardhwaj clashing gadas at the gate of Patal); first comment, hi+en captions, en localization done"
   }
  ],
  "queue": [],
