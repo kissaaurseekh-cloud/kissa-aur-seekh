@@ -31,7 +31,7 @@ Full reasoning: Growth Plan doc (Claude Docs, "Kissa Aur Seekh – Growth Plan (
 | 13 | 17 Dec | Ardhanarishwar (Bhringi rishi) | शिव जी आधे पार्वती क्यों बने? | Shiv Puran | done (29_ardhanarishwar) |
 | 4 | 18 Dec | Who else heard the Gita: Sanjay, Hanuman on Arjun's flag, Barbarik (Gita Jayanti 20 Dec) | अर्जुन के सिवा गीता किसने सुनी? | Mahabharat + tradition | done (30_gita_shrota) |
 | 8 | 19 Dec | Makardhwaj, Hanuman ji's son (tell it gently) | ब्रह्मचारी हनुमान जी का पुत्र कैसे? | Ahiravan katha (folk) | done (31_makardhwaj) |
-| 15 | 20 Dec | Ganesh breaks his tusk to keep writing the Mahabharat | गणेश जी ने अपना दाँत क्यों तोड़ा? | Mahabharat tradition | todo |
+| 15 | 20 Dec | Ganesh breaks his tusk to keep writing the Mahabharat | गणेश जी ने अपना दाँत क्यों तोड़ा? | Mahabharat tradition | done (32_ganesh_daant) |
 | 9 | 13 Jan | Bhishma on the bed of arrows waits for Uttarayan (Makar Sankranti 15 Jan) | भीष्म 58 दिन तीरों पर क्यों लेटे? | Mahabharat, Anushasan Parva | todo |
 
 When the list runs out (after 20 Dec, apart from Bhishma), pick a new story with the same test: a famous name people

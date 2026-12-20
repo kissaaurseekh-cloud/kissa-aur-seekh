@@ -1,5 +1,5 @@
 {
- "next_number": 32,
+ "next_number": 33,
  "published": [
   {
    "slug": "01_aakhri_ghar",
@@ -197,6 +197,13 @@
    "youtube_id": "bCrgzH0v_sk",
    "date": "2026-12-19",
    "note": "v4 hook (frame 1 = Hanuman ji and Makardhwaj clashing gadas at the gate of Patal); first comment, hi+en captions, en localization done"
+  },
+  {
+   "slug": "32_ganesh_daant",
+   "title": "Ganesh Ji Ne Apna Daant Kyun Toda? 😳 एकदंत की कथा #shorts",
+   "youtube_id": "8R5_Ha_2aq4",
+   "date": "2026-12-20",
+   "note": "v4 hook (frame 1 = Ganesh ji gripping his own glowing, cracking tusk at Vyas ji's desk, broken quill tumbling, palm leaves flying); first comment, hi+en captions, en localization done"
   }
  ],
  "queue": [],
