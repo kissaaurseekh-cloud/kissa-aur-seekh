@@ -37,3 +37,5 @@ Full reasoning: Growth Plan doc (Claude Docs, "Kissa Aur Seekh – Growth Plan (
 When the list runs out (after 20 Dec, apart from Bhishma), pick a new story with the same test: a famous name people
 search, plus a mystery, curse or conflict that people argue about (still alive?, who won?, why was a god cursed or
 defeated?), with an answer most Hindu viewers don't already know.
+
+New stories made after the list ran out: 33_kirat_arjun (21 Dec, Kirat-Arjun, Mahabharat Van Parva).

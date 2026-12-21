@@ -1,5 +1,5 @@
 {
- "next_number": 33,
+ "next_number": 34,
  "published": [
   {
    "slug": "01_aakhri_ghar",
@@ -204,6 +204,13 @@
    "youtube_id": "8R5_Ha_2aq4",
    "date": "2026-12-20",
    "note": "v4 hook (frame 1 = Ganesh ji gripping his own glowing, cracking tusk at Vyas ji's desk, broken quill tumbling, palm leaves flying); first comment, hi+en captions, en localization done"
+  },
+  {
+   "slug": "33_kirat_arjun",
+   "title": "Arjun Ne Shiv Ji Se Yuddh Kyun Kiya? 😳 किरात अर्जुन की कथा #shorts",
+   "youtube_id": "7FQ3sI_blKM",
+   "date": "2026-12-21",
+   "note": "new story (topics list ran out; Bhishma waits for 13 Jan). v4 hook (frame 1 = boar mid-leap, Arjun and the Kirat both loosing arrows); first comment, hi+en captions, en localization done"
   }
  ],
  "queue": [],
