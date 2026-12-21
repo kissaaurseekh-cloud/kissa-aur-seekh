@@ -102,6 +102,16 @@ anyway (good topics still win when tested), but don't rework the format after on
   streak started that day; repeated uploads may look like spam). Fix metadata, thumbnail or captions on the existing
   video instead; if the video itself is broken, keep it private and make the fixed one the next day's Short.
 
+### 21 Dec 2026: upload-time test (Akshita: "do anything you feel good, just make sure reels get viral")
+Shorts-feed views/day fell from ~900–1,100 (9–13 Dec) to 6–309 (14–18 Dec), starting the day of the Banke Bihari
+re-uploads. The flops' few viewers watched as well as on the hits (Ardhanarishwar 75 % viewed, 39 % stayed = best ever),
+so the feed stopped testing them; format and content stay. Changing ONE thing: the daily scheduled run moved from ~6:35 PM
+to 12:23 PM IST from 22 Dec (the Short goes live ~12:35 PM). Everything else stays the same during the test.
+- On the run of 26 Dec (or the first run after it): GET youtubeanalytics `v2/reports` (`dimensions=video`, metrics
+  `views,engagedViews,averageViewPercentage`, startDate 2026-12-14) and send Akshita a short comparison of the midday Shorts
+  (22–25 Dec) with the 7 PM ones (14–21 Dec). If midday is not clearly better, say so and propose the next single change.
+- Never delete/re-upload, never post two Shorts a day (rules above still hold).
+
 ### 8 Dec 2026: length test (Akshita)
 YouTube's channel assistant suggested going back to 45–60 s Shorts. Channel data (10 Nov–7 Dec) shows viewers leave after
 ~13–26 s whatever the length, but the long Shorts got more seconds watched per view (Ganesh 26 s vs Ashwatthama 14 s).
