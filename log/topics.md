@@ -38,4 +38,4 @@ When the list runs out (after 20 Dec, apart from Bhishma), pick a new story with
 search, plus a mystery, curse or conflict that people argue about (still alive?, who won?, why was a god cursed or
 defeated?), with an answer most Hindu viewers don't already know.
 
-New stories made after the list ran out: 33_kirat_arjun (21 Dec, Kirat-Arjun, Mahabharat Van Parva).
+New stories made after the list ran out: 33_kirat_arjun (21 Dec, Kirat-Arjun, Mahabharat Van Parva), 34_ram_hanuman_yuddh (built 22 Dec, Ram vs Hanuman, lok katha; queued after the upload failed).

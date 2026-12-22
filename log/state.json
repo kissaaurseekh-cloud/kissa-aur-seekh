@@ -1,5 +1,5 @@
 {
- "next_number": 34,
+ "next_number": 35,
  "published": [
   {
    "slug": "01_aakhri_ghar",
@@ -213,6 +213,40 @@
    "note": "new story (topics list ran out; Bhishma waits for 13 Jan). v4 hook (frame 1 = boar mid-leap, Arjun and the Kirat both loosing arrows); first comment, hi+en captions, en localization done"
   }
  ],
- "queue": [],
+ "queue": [
+  {
+   "slug": "34_ram_hanuman_yuddh",
+   "cover": [
+    "राम बनाम",
+    "हनुमान?"
+   ],
+   "title": "Ram Ji Vs Hanuman Ji, Yuddh Kyun Hua? 😳 राम हनुमान युद्ध कथा #shorts",
+   "description": "राम जी और हनुमान जी का युद्ध क्यों हुआ? 🏹🙏\nRam Ji vs Hanuman Ji, yuddh kyun hua? Ram Hanuman yuddh ki katha\n\nRam rajya mein ek raja ne Maharshi Vishwamitra ko pranam nahi kiya. Krodhit guru ne Shri Ram se suryast se pehle use dand dene ko kaha, aur Prabhu ne guru ko vachan de diya. Raja bhaag kar Hanuman Ji ki sharan mein gaya, aur Hanuman Ji ne uski raksha ka vachan diya. Ab ek taraf Prabhu Ram ke baan, doosri taraf unka sabse bada bhakt... Hanuman Ji ki kahani jo bahut kam log jaante hain.\n\nSeekh: Ram se bhi bada hai, Ram ka naam.\nKatha: Lok katha, Ramayan parampara (maana jaata hai)\n\nKya aapne yeh katha pehle suni thi? Comment mein batayein 🙏\n\nKissa Aur Seekh par roz milegi ek nayi bhakti katha. Kahani achhi lagi to Like, Share aur Subscribe zaroor karein!\n\n#hanumanji #jaishriram #shorts #hindistory #bhakti #kissaaurseekh",
+   "tags": [
+    "ram hanuman yuddh",
+    "ram vs hanuman",
+    "ram aur hanuman ka yuddh",
+    "hanuman ji ki kahani",
+    "राम हनुमान युद्ध",
+    "हनुमान जी की कथा",
+    "ram naam ki mahima",
+    "ram se bada ram ka naam",
+    "राम से बड़ा राम का नाम",
+    "vishwamitra",
+    "jai shri ram",
+    "hanuman katha",
+    "hindu mythology",
+    "pauranik katha",
+    "bhakti katha",
+    "sanatan dharma",
+    "hindi katha",
+    "kissa aur seekh"
+   ],
+   "en_title": "Ram vs Hanuman: Why Did This Battle Happen? 😳 Ram Hanuman Yuddh Story #shorts",
+   "en_description": "Why did Lord Ram shoot arrows at his greatest devotee Hanuman?\nA king refused to bow to Sage Vishwamitra, the guru asked Ram to punish him by sunset, and the king ran to Hanuman for protection.\nLesson: Even greater than Ram is the name of Ram.\n\n#hanumanji #jaishriram #shorts #hindistory #bhakti #kissaaurseekh",
+   "comment": "Kya Ram naam Ram se bhi bada hai? 🤔 Haan ya Na, comment mein likhiye 👇 Jai Shri Ram 🙏",
+   "note": "built and checked on 22 Dec 2026 (21.9 s, v4 hook: Ram ji's arrows melting into petals at Hanuman ji's Ram-naam glow); video, cover, hi+en srt already in videos/. Upload failed twice on 22 Dec with Zapier 429 Too Many Requests, nothing was uploaded. Next run: skip the build (files are ready) and start at step 6a."
+  }
+ ],
  "playlist_id": "PLD5ufVzMwbPM"
 }
