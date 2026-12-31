@@ -1,5 +1,5 @@
 {
-  "next_number": 35,
+  "next_number": 36,
   "published": [
     {
       "slug": "01_aakhri_ghar",
@@ -218,6 +218,13 @@
       "youtube_id": "4Z02yyl7EzE",
       "date": "2026-12-30",
       "note": "built 22 Dec; upload blocked by Zapier 429 on 22-29 Dec, went through on 30 Dec (first try). v4 hook (frame 1 = Ram ji's arrows melting into petals at Hanuman ji's Ram-naam glow); status+AI disclosure, thumbnail, playlist, hi+en captions, en localization, first comment done. First Short at the midday slot (~12:25 PM IST)."
+    },
+    {
+      "slug": "35_arjun_setu",
+      "title": "Hanuman Ji Ne Arjun Ka Pul Kyun Toda? 😳 अर्जुन हनुमान कथा #shorts",
+      "youtube_id": "99X64I03m5c",
+      "date": "2026-12-31",
+      "note": "new story (topics list ran out; Bhishma waits for 13 Jan). v4 hook (frame 1 = Hanuman ji's foot breaking Arjun's arrow bridge over the sea, arrows flying); status+AI disclosure, thumbnail, playlist, hi+en captions, en localization, first comment done. Midday slot."
     }
   ],
   "queue": [],
