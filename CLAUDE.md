@@ -110,6 +110,8 @@ to 12:23 PM IST from 22 Dec (the Short goes live ~12:35 PM). Everything else sta
 - On the run of 26 Dec (or the first run after it): GET youtubeanalytics `v2/reports` (`dimensions=video`, metrics
   `views,engagedViews,averageViewPercentage`, startDate 2026-12-14) and send Akshita a short comparison of the midday Shorts
   (22–25 Dec) with the 7 PM ones (14–21 Dec). If midday is not clearly better, say so and propose the next single change.
+  NOTE (1 Jan 2027): no Short went out 22–29 Dec (Zapier 429), so the first midday Shorts are 30 Dec, 31 Dec and 1 Jan;
+  analytics lag ~2 days. Do this comparison on the run of 4 Jan (midday = 30 Dec–2 Jan vs 7 PM = 14–21 Dec, first ~2–3 days each).
 - Never delete/re-upload, never post two Shorts a day (rules above still hold).
 
 ### 8 Dec 2026: length test (Akshita)
