@@ -1,5 +1,5 @@
 {
-  "next_number": 37,
+  "next_number": 38,
   "published": [
     {
       "slug": "01_aakhri_ghar",
@@ -234,6 +234,39 @@
       "note": "new story (topics list ran out; Bhishma waits for 13 Jan). Shiv Puran, Kotirudra Samhita: Vishnu ji's 1000 lotuses, Shiv ji hides one, Vishnu ji offers his lotus-eye (shown only as light), Shiv ji gives the Sudarshan chakra. v4 hook (frame 1 = Vishnu ji before the glowing Shivling, lotuses flying, a lotus of light rising from his face); status+AI disclosure, thumbnail, playlist, hi+en captions, en localization, first comment done. Midday slot."
     }
   ],
-  "queue": [],
+  "queue": [
+    {
+      "slug": "37_shani_ganesh",
+      "cover": [
+        "गणेश जी का सिर",
+        "शनि की नज़र से?"
+      ],
+      "built": true,
+      "note": "built and pushed 2 Jan 2027 (videos/37_shani_ganesh.mp4, cover, _hi.srt and _en.srt already in the repo); YouTube upload_video returned 429 twice on 2 Jan, nothing uploaded (checked). Next run: skip building, upload this video as-is, then 6c-6i.",
+      "title": "Ganesh Ji Ka Sir Shani Dev Ki Nazar Se Gaya? 😳 गणेश जी की कथा #shorts",
+      "description": "गणेश जी का सिर… शनि देव की नज़र से गया? 🐘\nGanesh Ji ka sir Shani Dev ki nazar se kaise gaya? Ganesh Ji aur Shani Dev ki kahani\n\nBal Ganesh ke janm par Kailash mein utsav tha aur saare devta unhe dekhne aaye. Sirf Shani Dev ne apni nazar jhuka kar rakhi, kyunki unhe ek shraap mila tha. Mata Parvati ne zid ki ki woh unke bete ko dekhein. Phir jo hua, wahi Ganesh Ji ke gajmukh (Gajanan) banne ki ek kam suni hui katha hai.\n\nSeekh: Kisi ki \"na\" ke peeche ki wajah bhi suniye.\nKatha: Brahma Vaivarta Puran, Ganapati Khand (doosre Puranon mein Shiv Ji wali katha aati hai)\n\nAapne Ganesh Ji ki yeh katha pehle suni thi? Comment mein batayein 🙏\n\nKissa Aur Seekh par roz milegi ek nayi bhakti katha. Kahani achhi lagi to Like, Share aur Subscribe zaroor karein!\n\n#ganeshji #shanidev #shorts #hindistory #bhakti #kissaaurseekh",
+      "tags": [
+        "ganesh ji ki katha",
+        "shani dev aur ganesh ji",
+        "ganesh ji ka sir",
+        "गणेश जी की कथा",
+        "शनि देव",
+        "ganesh ji story",
+        "shani dev story",
+        "gajanan katha",
+        "ganpati bappa",
+        "brahma vaivarta puran",
+        "hindu mythology",
+        "pauranik katha",
+        "bhakti katha",
+        "sanatan dharma",
+        "hindi katha",
+        "kissa aur seekh"
+      ],
+      "en_title": "How Did Shani Dev's Gaze Take Ganesh Ji's Head? 😳 Ganesh Story #shorts",
+      "en_description": "Did Ganesh ji lose his head to Shani Dev's gaze? 🐘\nAt baby Ganesh's birth celebration every god came to see him, but Shani Dev kept his eyes lowered because of a curse. Mother Parvati insisted that he look at her son...\nLesson: when someone says no, listen to the reason behind it too.\nSource: Brahma Vaivarta Puran, Ganapati Khand.\n\n#ganeshji #shanidev #shorts #hindistory #bhakti #kissaaurseekh",
+      "comment": "Kya aapne Ganesh Ji ki yeh katha pehle suni thi? 🤔 Haan ya Na, comment mein likhiye 👇🙏"
+    }
+  ],
   "playlist_id": "PLD5ufVzMwbPM"
 }
